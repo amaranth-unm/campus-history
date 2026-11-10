@@ -13,7 +13,75 @@ start:                                   # the year your story begins, shown on 
 # Leave this line as it is.
 layout: essay
 ---
+Maya: Hey, Jordan! Are you heading to bio lab in Castetter?
 
+Jordan: Yeah. I always get lost in that building. It’s huge.
+
+Maya: It really is. I read it’s about 150,000 square feet.
+
+Jordan: No wonder. How old is it, anyway?
+
+Maya: It’s from around 1951, so it’s over seventy years old. The biology department moved in that same year.
+
+Jordan: Wow. Who was Castetter? I’ve always wondered.
+
+Maya: Edward Castetter. He was a biology professor and the department chair. He studied how Native peoples in the Southwest used plants for food, like agave and yucca.
+
+Jordan: So he was a plant guy.
+
+Maya: Kind of. He studied plants and people together. Later he became dean of the graduate school, then academic vice president, until he retired in 1961. The biology complex was named in his honor.
+
+Jordan: That’s a lot of jobs. But the inside doesn’t feel that old. Some of the labs look brand new.
+
+Maya: That’s because it’s been added onto a lot. There was an addition in the 1960s, then the Potter Wing, and a remodel in the early 1970s.
+
+Jordan: Where did you learn all this?
+
+Maya: UNM’s archives and the biology department’s history pages. They even have old construction records.
+
+Jordan: Construction records? Sounds thrilling.
+
+Maya: Not really. But the museum part is cool. Until 2001, the Museum of Southwestern Biology kept all its collections here. Plants, insects, fish, everything.
+
+Jordan: In this building? Where did they put it all?
+
+Maya: A lot of it was in the basement. The fish collection was crammed into a pretty small space.
+
+Jordan: Jars of fish in the basement. Kind of creepy.
+
+Maya: Kind of cool, though. And the whole collection started with Castetter’s own specimen collecting, back in 1928.
+
+Jordan: So one professor’s collection grew into a big museum?
+
+Maya: Pretty much. They moved it to the CERIA building across the way because they needed more room and better storage.
+
+Jordan: Makes sense. Is the basement normal now?
+
+Maya: Yes. It had a two-year, seven-million-dollar renovation that finished around 2007, so it’s much friendlier for students.
+
+Jordan: That explains the study area down there. I thought I just got lucky.
+
+Maya: Ha. And you know the greenhouse on the south side? That’s part of an addition that earned LEED Gold.
+
+Jordan: What’s LEED?
+
+Maya: It’s a rating for green buildings, ones that save energy and water. It was UNM’s first LEED-certified project.
+
+Jordan: Impressive. I’ll look at it differently next time I walk by.
+
+Maya: There’s more. Around 2012, people worried the building needed repairs, so a bond was proposed to pay for renovating Castetter and Riebsomer Halls.
+
+Jordan: So it’s old, but it’s still getting fixed up.
+
+Maya: Right. That’s probably normal for a big science building.
+
+Jordan: Well, I should go. Lab starts in five minutes.
+
+Maya: Same here. Come on, I’ll walk you to the right door this time.
+
+Jordan: Please. Last week I ended up in a stairwell.
+
+Maya: Everyone does at least once.
 This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
 
 Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
