@@ -20,14 +20,14 @@ In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requ
 
 {% include images/figure.html
   class="BiddingBegun"
-  width="100%"
+  width="55%"
   caption="A notice to contractors that the University was looking for bids for building the new Dining Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15."
   image-path="BiddingBegun.png"
 %}
 
 {% include images/figure.html
   class="BiddingPrices"
-  width="100%"
+  width="55%"
   caption="All 9 construction bidders for the Dining Hall, and their dollar amounts. Center for Southwest Research, Facility Planning Archives 028, Box #15."
   image-path="BiddingPrices.jpg"
 %}
@@ -43,6 +43,13 @@ The building was complete by early spring of 1930, and opened shortly after, dur
   width="100%"
   caption="The Dining Hall shortly after it was opened, being in the open, with two trees next to the street entrance. Center for Southwest Research, Facility Planning Archives 028, Box #15"
   image-path="Dining-Hall.jpg"
+%}
+
+{% include images/figure.html
+  class="BuildingFloorPlan"
+  width="55%"
+  caption="The original building floor plan, under name building #8, most likely created in 1950s during mild renovations for Language Department. Center for Southwest Research, Facility Planning Archives 028, Box #15"
+  image-path="BuildingFloorplan.jpg"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
