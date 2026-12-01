@@ -1,17 +1,19 @@
 ---
 # Change these five lines as soon as you copy this starter.
-title: Bandelier Hall East
+title: Bandelier Hall - East
 author: Caleb J. Brock
 category: Academic Building               
 header-image: bandelier-hall-1960s.jpg   
 header-caption: Photograph by University of New Mexico Digital Collections, Center for Southwest Research, est. 1960s.
 # Fill these in later, once your research is under way.
-card-description: From Dining Hall to Language Department to Geography Department, this multi-role building has undergone multiple changes since it opened to students in 1930. 
+card-description: From Dining Hall, to Language Department, to Geography Department, this multi-role building has undergone multiple changes since it opened to students in 1930. 
 start:                                   # the year your story begins, shown on the map
 
-# Leave this line as it is.
+# Leave this line as it is.//
 layout: essay
 ---
+Since its founding ideas, Bandelier Hall East has been the building to take care of isues, while causing new ones to form. From 1930, when the University of New Mexico open it's new Dining Hall, to 1957 when the Language Department took ove the hall until 1984. Come then, the Language got a bran new hall just a block away, and transfeer jidh 
+
 Bandelier Hall East, located at 401 Terrace Street NE on the University of New Mexico's main campus in Albuquerque, represents nearly a century of architectural and academic development. Constructed in 1930, the building has served multiple purposes, including a dining hall, bookstore, registration center, and academic facility. Its history reflects the university's changing needs and its commitment to preserving the architectural character of New Mexico.
 
 The building was designed in 1930 by architect Miles Brittelle in the Spanish-Pueblo Revival style. This architectural movement combined elements of Spanish colonial and Pueblo building traditions, creating a distinctive appearance associated with the American Southwest. Bandelier Hall incorporated a Mission-inspired parapet, a decorative wall niche known as a nicho, and a central entrance hallway called a zaguan. These features contributed to the university's regional architectural identity. According to a 2018 UNM Newsroom article, the building's original façade remained largely unchanged for 88 years, except for the addition of a portico in 1941. 
