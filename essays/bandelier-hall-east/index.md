@@ -19,23 +19,23 @@ In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requ
 
 
 {% include images/figure.html
-  class="BiddingBegun"
+  class="img-center"
   width="55%"
   caption="A notice to contractors that the University was looking for bids for building the new Dining Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15."
   image-path="BiddingBegun.png"
 %}
 
-{! include images/figure.html
-  class="BiddingPrices"
+{% include images/figure.html
+  class="img-center"
   width="55%"
   caption="All 9 construction bidders for the Dining Hall, and their dollar amounts. Center for Southwest Research, Facility Planning Archives 028, Box #15."
   image-path="BiddingPrices.jpg"
-!}
+%}
 
 The building was complete by early spring of 1930, and opened shortly after, during that spring semester. However, only a year later, contractors and staff were complaining of temperature control issues, mostly with ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judical system until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s contstruction progress, as the building remained unstuccoed for much of its early history, creating "an eyesore" on campus. 
 
 {% include images/figure.html
-  class="Dining-Hall"
+  class="img-center"
   width="100%"
   caption="The Dining Hall shortly after it was opened, being in the open, with two trees next to the street entrance. Center for Southwest Research, Facility Planning Archives 028, Box #15"
   image-path="Dining-Hall.jpg"
