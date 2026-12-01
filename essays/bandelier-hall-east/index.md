@@ -25,18 +25,14 @@ In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requ
   image-path="BiddingBegun.png"
 %}
 
-{% include images/figure.html
+{! include images/figure.html
   class="BiddingPrices"
   width="55%"
   caption="All 9 construction bidders for the Dining Hall, and their dollar amounts. Center for Southwest Research, Facility Planning Archives 028, Box #15."
   image-path="BiddingPrices.jpg"
-%}
+!}
 
-The building was complete by early spring of 1930, and opened shortly after, during that spring semester.
-
-<!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
-     image-path is just the filename: upload your images into this essay's folder,
-     next to index.md. -->
+The building was complete by early spring of 1930, and opened shortly after, during that spring semester. However, only a year later, contractors and staff were complaining of temperature control issues, mostly with ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judical system until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s contstruction progress, as the building remained unstuccoed for much of its early history, creating "an eyesore" on campus. 
 
 {% include images/figure.html
   class="Dining-Hall"
@@ -98,6 +94,10 @@ Use this section to show readers a document, not just a photograph. Scanned lett
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
      Keep it centered, not floated. -->
+
+     <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
+     image-path is just the filename: upload your images into this essay's folder,
+     next to index.md. -->
 
 {% include images/figure.html
   class="img-center"
