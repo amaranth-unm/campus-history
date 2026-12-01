@@ -27,7 +27,7 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
 {% include images/figure.html
   class="Dining-Hall"
   width="100%"
-  caption="The Dining Hall shortly after it was opened, being in the open, with two trees next to the street entrance. Center for Southwest Research, Archives 028, Box 15 [source] (https://econtent.unm.edu/digital/collection/ULPhotoImag/id/99/rec/5)"
+  caption="The Dining Hall shortly after it was opened, being in the open, with two trees next to the street entrance. Center for Southwest Research, Archives 028, Box 15"
   image-path="Dining-Hall.jpg"
 %}
 
