@@ -1,6 +1,6 @@
 ---
 # Change these five lines as soon as you copy this starter.
-title: Zimmerman-Library
+title: Zimmerman Library
 author: Sophia Rohr 
 category: Academic Building    # change to a category from the student guide
 header-image: IMG_9130.jpeg   # the filename of your own image
