@@ -33,7 +33,7 @@ In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requ
   image-path="BiddingPrices.jpg"
 %}
 
-The building was complete by early spring of 1930, and opened shortly after, during that spring semester. However, only a year later, contractors and staff were complaining of the University's attempt to save money, with temperature control issues, mostly related to the ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judical system until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s contstruction progress, as the building remained unstuccoed for much of its first year, creating "an eyesore" on campus. 
+The building was complete by early spring of 1930, and opened shortly after, during that spring semester. The Dining Hall was put in a corner, between the roads of Ash and Terrace, where many buildings are still at the slight angle that Ash used to run through Campus. It was chosen to be placed there for its centering between dormitories at the time.
 
 {% include images/figure.html
   class="img-center"
@@ -45,15 +45,17 @@ The building was complete by early spring of 1930, and opened shortly after, dur
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="The original building floor plan, under name building #8, most likely created in 1950s during mild renovations for Language Department. Center for Southwest Research, Facility Planning Archives 028, Box #15"
+  caption="The original building floor plan, under name building #8, most likely created in 1950s during mild renovations for Language Department. The faded out part of the drawing is Bandelier Hall West, conntected by a walkway. Center for Southwest Research, Facility Planning Archives 028, Box #15"
   image-path="BuildingFloorPlan.png"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
+However, only a year later, contractors and staff were complaining of the University's attempt to save money, with temperature control issues, mostly related to the ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judical system until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s contstruction progress, as the building remained unstuccoed for much of its first year, creating "an eyesore" on campus. 
 
-## What Changed
+After the 1950 opening of Mesa Vista Hall, the Dining Hall became only the Girl's Dining Hall, and following the 1957 opening a girl's dormitory, the Dining Hall had become obsolote and became known as the Old Dining Hall. Plans were in development for what was going to happen to the Old Dining Hall, when it was decided that the up and coming Language department would take over the hall.
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+## Language & Registration
+
+In 1957, the Language department took over the Old Dining Hall, and renopened it as 'Joaquin Ortega Hall' the next year on June 11th, 1958. Students were able to use a new electronic language tools, and were able to take 'modern languages' of Spanish, German, and French. 
 
 This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
 
