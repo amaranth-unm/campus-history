@@ -15,8 +15,7 @@ Since its founding in 1930, Bandelier Hall East has been a adaptable building, h
 
 ## The Dining Hall
 
-In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The Unviersity received a total of 9 bids, chosing the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after, but construction and maintence quickly began to run into issues.
-
+In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The Unviersity received a total of 9 bids, chosing the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after, but construction and maintence quickly began to run into issues. Additionally, the stock market crash of 1929 and following Great Depression made construction of the building change dramatically from its original plan.
 
 {% include images/figure.html
   class="img-center"
@@ -32,7 +31,7 @@ In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requ
   image-path="BiddingPrices.jpg"
 %}
 
-The building was complete by early spring of 1930, and opened shortly after, during that spring semester. However, only a year later, contractors and staff were complaining of temperature control issues, mostly with ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judical system until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s contstruction progress, as the building remained unstuccoed for much of its early history, creating "an eyesore" on campus. 
+The building was complete by early spring of 1930, and opened shortly after, during that spring semester. However, only a year later, contractors and staff were complaining of the University's attempt to save money, with temperature control issues, mostly related to the ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judical system until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s contstruction progress, as the building remained unstuccoed for much of its first year, creating "an eyesore" on campus. 
 
 {% include images/figure.html
   class="img-center"
@@ -42,7 +41,7 @@ The building was complete by early spring of 1930, and opened shortly after, dur
 %}
 
 {% include images/figure.html
-  class="BuildingFloorPlan"
+  class="img-center"
   width="55%"
   caption="The original building floor plan, under name building #8, most likely created in 1950s during mild renovations for Language Department. Center for Southwest Research, Facility Planning Archives 028, Box #15"
   image-path="BuildingFloorPlan.png"
