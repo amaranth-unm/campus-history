@@ -1,4 +1,4 @@
----
+<img width="567" height="722" alt="image" src="https://github.com/user-attachments/assets/4a44b149-8563-4264-9f1c-976cbc3e5b06" />---
 # Change these five lines as soon as you copy this starter.
 title: Bandelier Hall - East
 author: Caleb J. Brock
@@ -16,9 +16,25 @@ Since its founding in 1930, Bandelier Hall East has been a adaptable building, h
 
 ## The Dining Hall
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
+In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The Unviersity received a total of 9 bids, chosing the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after, but construction and maintence quickly began to run into issues.
 
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
+{% assign images =
+"BiddingBegun.png,
+BiddingPrices.jpg,
+CertificationPayment.jpg" | split: ','
+%}
+
+{% assign headers =
+"Bidding has Begun,
+Prices of all Bids,
+Certification of Payment" | split: ','
+%}
+
+{% assign captions =
+"A notice to contractors that the University was looking for bids for building the new Dining Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15.|
+All 9 construction bidders for the Dining Hall, and their dollar amounts. Center for Southwest Research, Facility Planning Archives 028, Box #15.|
+Certification of Edward Lembke and Co. being selected as builder, as well as first payment to Architects George Williamson and Co. Center for Southwest Research, Facility Planning Archives 028, Box #15" | split: '|'
+%}
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
@@ -27,7 +43,7 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
 {% include images/figure.html
   class="Dining-Hall"
   width="100%"
-  caption="The Dining Hall shortly after it was opened, being in the open, with two trees next to the street entrance. Center for Southwest Research, Archives 028, Box 15"
+  caption="The Dining Hall shortly after it was opened, being in the open, with two trees next to the street entrance. Center for Southwest Research, Facility Planning Archives 028, Box #15"
   image-path="Dining-Hall.jpg"
 %}
 
