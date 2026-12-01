@@ -17,23 +17,22 @@ Since its founding in 1930, Bandelier Hall East has been a adaptable building, h
 
 In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The Unviersity received a total of 9 bids, chosing the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after, but construction and maintence quickly began to run into issues.
 
-{% assign images =
-"BiddingBegun.png,
-BiddingPrices.jpg,
-CertificationPayment.jpg" | split: ','
+
+{% include images/figure.html
+  class="BiddingBegun"
+  width="100%"
+  caption="A notice to contractors that the University was looking for bids for building the new Dining Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15."
+  image-path="BiddingBegun.png"
 %}
 
-{% assign headers =
-"Bidding has Begun,
-Prices of all Bids,
-Certification of Payment" | split: ','
+{% include images/figure.html
+  class="BiddingPrices"
+  width="100%"
+  caption="All 9 construction bidders for the Dining Hall, and their dollar amounts. Center for Southwest Research, Facility Planning Archives 028, Box #15."
+  image-path="BiddingPrices.jpg"
 %}
 
-{% assign captions =
-"A notice to contractors that the University was looking for bids for building the new Dining Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15.|
-All 9 construction bidders for the Dining Hall, and their dollar amounts. Center for Southwest Research, Facility Planning Archives 028, Box #15.|
-Certification of Edward Lembke and Co. being selected as builder, as well as first payment to Architects George Williamson and Co. Center for Southwest Research, Facility Planning Archives 028, Box #15" | split: '|'
-%}
+The building was complete by early spring of 1930, and opened shortly after, during that spring semester.
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
