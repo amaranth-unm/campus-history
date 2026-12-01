@@ -103,7 +103,7 @@ As this structure was being installed there were many positive opinions towards 
 
 While Fiesta Dancers is one of the more unique pieces of art on The University of New Mexicos campus, it is one of five duplicates that Jimenez also constructed, though they are all slightly different from each other. Jimenez’s work is a clear representation of what stances he wanted to make visible. 
 
-Though with a lot of controversial ideas about Luis, he continued to make art that people question the height of his career. 
+Though with a lot of controversial ideas about Luis, he continued to make art that people questioned in the height of his career. 
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
