@@ -8,7 +8,7 @@ header-caption: Fiesta Dancers - New Mexicos Digital Collection 2018.
 
 # Fill these in later, once your research is under way.
 card-description: The Fiesta Jarabe Statue shows the importance of representation in Mexican-American Heritage. Luis Jimenez's artwork has a clear message behind the "working-class" of the statue.
-
+start: 1996
 # Leave this line as it is.
 layout: essay
 ---
