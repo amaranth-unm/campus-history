@@ -1,5 +1,3 @@
-<img width="567" height="722" alt="image" src="https://github.com/user-attachments/assets/4a44b149-8563-4264-9f1c-976cbc3e5b06" />---
-# Change these five lines as soon as you copy this starter.
 title: Bandelier Hall - East
 author: Caleb J. Brock
 category: Academic Building               
