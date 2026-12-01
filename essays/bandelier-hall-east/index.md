@@ -14,7 +14,7 @@ layout: essay
 ---
 Since its founding in 1930, Bandelier Hall East has been a adaptable building, having supported many different departments, centers, and purposes. From 1930, when the University of New Mexico openned it's new Dining Hall, till 1957, when the purpose of having a dining hall became obsolete. In 1957, the Language Department at UNM transfered to it, and rennammed the hall to "Joaquin Ortega Hall", which it was nammed as until new Ortega Hall was founded in 1971. After the move, the hall was rennamed again to its present name, Bandelier Hall East, due to its proximity to the already present Bandelier Hall. For 13 years, the hall become the Center of Registration for all students, aiding in a central location on campus. In 1984, a rising Geography department at UNM was looking for a new home, and found some good bones were Bandelier Hall stood. They renovated the hall to the Geography Department's specifications in 1984, before they moved into the hall. The hall has undergone minor renovations since then, but still has the same floorplan as it did after the 1984 renovations.
 
-## Main Story
+## The Dining Hall
 
 Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
 
@@ -25,10 +25,10 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
      next to index.md. -->
 
 {% include images/figure.html
-  class="img-center"
+  class="Dining-Hall"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption="The Dining Hall shortly after it was opened, being in the open, with two trees next to the street entrance. Center for Southwest Research, University Libraries, University of New Mexico Archives 028, Box 15 [source] (https://econtent.unm.edu/digital/collection/ULPhotoImag/id/99/rec/5)"
+  image-path="Dining-Hall.jpg"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
