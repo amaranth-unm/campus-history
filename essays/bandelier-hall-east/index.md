@@ -49,7 +49,7 @@ The building was complete by early spring of 1930, and opened shortly after, dur
   class="BuildingFloorPlan"
   width="55%"
   caption="The original building floor plan, under name building #8, most likely created in 1950s during mild renovations for Language Department. Center for Southwest Research, Facility Planning Archives 028, Box #15"
-  image-path="BuildingFloorplan.jpg"
+  image-path="BuildingFloorPlan.png"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
