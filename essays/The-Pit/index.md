@@ -111,10 +111,13 @@ The biggest difference is that my essay still has those main facts, but there’
 
 .page-wrap .container > h2.essay-sources-heading,
 .page-wrap .container > p.essay-source-label,
+.page-wrap .container > p.essay-source-label *,
 .page-wrap .container > p.essay-source-label + ul,
-.page-wrap .container > p.essay-source-label + ul :is(li, a, em, strong) {
+.page-wrap .container > p.essay-source-label + ul * {
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 0.95rem;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 .page-wrap .container > p.essay-source-label {
