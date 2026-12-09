@@ -44,11 +44,15 @@ When the Lobos make a big play, it can get loud enough that you can barely hear 
 
 UNM hosted the Final Four at The Pit in 1983. It’s the last stage of the NCAA basketball tournament, when four teams are left competing for the national title. Most people expected Houston to win the championship, but North Carolina State kept the game close. In the final seconds, Lorenzo Charles caught a teammate’s missed shot and dunked it, giving North Carolina State the title.
 
+The Lobos usually had the home crowd behind them on that court, but that night the people watching were there to see who would win the national championship. Houston had the lead late in the game, and North Carolina State had to come back just to give itself a chance. That’s what makes the dunk worth talking about. It happened at the end of a game that Houston was expected to win, and it was over almost as soon as the ball went in. For people reading about it the next morning, Albuquerque was where that whole thing happened.
+
 For UNM, hosting the Final Four was a big deal on its own. The national champion was decided on the same court where the Lobos played their home games. The way it ended gave newspapers across the country a reason to write about what happened in Albuquerque, and it’s still one of the games The Pit is known for.
 
 ## The Pit Today
 
 When UNM renovated The Pit in 2010, it gave fans more room to get around and added new video boards and a Lobo store. UNM also gave fans a chance to put their names on paving stones near the entrance. After decades of people coming to games there, it gave some of those fans a way to leave their names on a place they’d helped make what it was.
+
+The 2010 renovation changed a lot about what people saw once they got inside. There were new video boards, updated seats, and more room to get around. Those changes are easier to understand when you think about what people do at The Pit besides watch the game. They walk around looking for their section, stop to get food, and meet up with people before taking their seats. The renovation made more room for those parts of game night while keeping the court in the same place.
 
 Fans who watched the Lobos at University Arena in 1966 walked in and looked down to see the court. Fans do the same thing today. The building has changed over the years, but that first view is something generations of Lobo fans have in common.
 
