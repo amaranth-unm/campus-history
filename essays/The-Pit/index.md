@@ -56,6 +56,14 @@ The 2010 renovation changed a lot about what people saw once they got inside. Th
 
 Fans who watched the Lobos at University Arena in 1966 walked in and looked down to see the court. Fans do the same thing today. The building has changed over the years, but that first view is something generations of Lobo fans have in common.
 
+## Comparing the AI Draft and My Revision
+
+When I compare the AI essay to what I have now, the AI draft feels kind of empty. It has the main facts, like when The Pit opened and what happened at the Final Four, but there’s barely any context. After reading it, you know what happened, but you still don’t really know what makes The Pit different or why people here care about it so much.
+
+One thing that stood out to me was how the AI draft said, “The Pit was expanded in 1975 to accommodate more spectators,” and then pretty much moved on. The 1976 article explained that UNM was turning fans away because there weren’t enough seats. It also talked about how they had to widen the concourse and add more concession stands and restrooms. I didn’t realize how much of the building had to change just to fit more people.
+
+The biggest difference is that my essay still has those main facts, but there’s more about what was going on around them. The original says the court is underground and that UNM added more seats. In my version, those things are connected to what it’s like to go to a game there and how the people who kept showing up had a part in how The Pit changed.
+
 ## Sources
 {: .essay-sources-heading}
 
