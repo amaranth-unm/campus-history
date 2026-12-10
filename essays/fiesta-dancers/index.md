@@ -30,7 +30,7 @@ Luis Jimenez, born in 1940 in El Paso, Texas, was a famous Chicano artist who pu
   class="img-center"
   width="100%"
   caption="This is an early sketch of what the Fiesta Dancers would soon come to be. She is one of a few that Jimenez made prior to the making of the Fiesta Dancers. Eduardo Fuss Photograph Collection (PICT 2011-001), Center for Southwest Research and Special Collections, University of New Mexico Libraries"
-  image-path="female-fiesta-dancer.pdf"
+  image-path="female-fiesta-dancer.jpg"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
