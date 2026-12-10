@@ -58,21 +58,23 @@ After the 1950 opening of Mesa Vista Hall, the Dining Hall became only the Girl'
 In 1957, the Language department took over the Old Dining Hall, and renopened it as 'Joaquin Ortega Hall' the following year on June 11th, 1958. Students were able to use a new electronic language tools, and were able to take 'modern languages' of Spanish, German, and French. 
 
 {% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
+"inside-lab-1.png,
+inside-lab-2.png,
+inside-lab-3.png,
+joaquin-ortega-hall-sign.png"| split: ','
 %}
 
 {% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
+"Inside Language Lab, Overview,
+Inside Language Lab, Individual desk,
+Some Options for Students,
+A New Sign for an Old Building" | split: ','
 %}
 
 {% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
+"An overview of some students listening to languages in the converted Joaquin Ortega Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15.|
+A student working on her listening writing skills at Joaquin Ortega Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15.|
+Some of the options of languages that students could take in the hall. Center for Southwest Research, Facility Planning Archives 028, Box #15. | A sign showcasing the new hall to students. Center for Southwest Research, Facility Planning Archives 028, Box #15." | split: '|'
 %}
 
 {% include images/carousel.html
