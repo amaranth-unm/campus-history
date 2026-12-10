@@ -12,7 +12,9 @@ start:                                   # the year your story begins, shown on 
 
 # Leave this line as it is.
 layout: essay
---- Nestled nearly a mile high at an elevation of 5,100 feet in Albuquerque, New Mexico, University Stadium has served as the proud home of the University of New Mexico (UNM) Lobos football team for over six decades. 
+--- 
+
+Nestled nearly a mile high at an elevation of 5,100 feet in Albuquerque, New Mexico, University Stadium has served as the proud home of the University of New Mexico (UNM) Lobos football team for over six decades. 
 Origins and Construction (1958–1960)
 Prior to 1960, the Lobos played their home games at Zimmerman Field on the main campus. By the late 1950s, the growing university needed a modern athletic facility. Groundbreaking for the new venue took place in 1958 on UNM’s south campus. Designed by the architectural firm W.C. Kruger and Associates, the stadium utilized a unique "berm" style. Rather than relying on an expensive elevated steel superstructure, builders poured steel-reinforced concrete directly onto the earth carved into the local arroyo landscape. The initial construction cost approximately $4 million and yielded an opening capacity of 30,000 spectators. 
 The stadium officially opened on September 17, 1960, with the Lobos decisively defeating the University of Mexico 77–6 (some historical accounts alternatively reference an early game against arch-rival New Mexico State). 
