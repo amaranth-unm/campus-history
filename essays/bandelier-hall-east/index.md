@@ -65,9 +65,9 @@ joaquin-ortega-hall-sign.png"| split: ','
 %}
 
 {% assign headers =
-"Inside Language Lab, Overview,
-Inside Language Lab, Individual desk,
-Some Options for Students,
+"Inside Language Lab,
+Inside Language Lab,
+A Selection of Language,
 A New Sign for an Old Building" | split: ','
 %}
 
