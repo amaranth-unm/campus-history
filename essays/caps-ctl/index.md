@@ -90,7 +90,7 @@ Perhaps academic success should not be measured exclusively by what students are
 
 Institutional histories often document when a program was established, who held administrative positions, and when organizational changes occurred. What they don't always capture is the dedication, creativity, persistence, and personal investment of the people responsible for those accomplishments.
 
-The resources available to students at UNM today did not simply come into existence. They were advocated for, developed, challenged, and improved upon by people who recognized a need within their academic community. As the program approaches its 50th anniversary in 2029–2030, preserving its history provides an opportunity to recognize those individuals and their contributions. Understanding how these resources came to be may also help us better understand where they have the potential to go in the future.
+The resources available to students and faculty at UNM today did not simply come into existence. They were advocated for, developed, challenged, and improved upon by people who recognized a need within their academic community. As the program approaches its 50th anniversary in 2029–2030, preserving its history provides an opportunity to recognize those individuals and their contributions. Understanding how these resources came to be may also help us better understand where they have the potential to go in the future.
 
 {% include images/figure.html
   class="img-center"
