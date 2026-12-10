@@ -37,41 +37,19 @@ Every image needs a caption, including this one. A caption should explain what t
 
 ## Origins of the Fiesta Dancers and the Outcry Surrounding Them
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
-
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+As mentioned previously, Jimenez created the Fiesta Jarabe as a tribute to the Southwestern working-class people. Fiesta dancing has an Afro-Peruvian origin, having been created out of a combined celebration of freedom from slavery. It signifies freedom, independence, individuality, and creativity. Through his creations, Jimenez showcased the discrimination often faced by his people while also representing them and cementing them alongside history. After the Fiesta Dancers were finished, some of the public found his art "ugly" or "inelegant" and criticized his choice of creations. However, he stuck by his works and emphasized the message of his work even more through the outcry of the public. 
 
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
      Carousel captions are plain text: Markdown links will NOT work here, so write out
      the collection name and box number instead of linking. -->
 
-{% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Outcry by Public in 1996. Source: The Albuquerque Tribune Newspaper 
+  image-path="ugly-article.jpg"
 %}
-
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
-%}
-
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
-
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
-
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
-
 ## Evidence
 
 Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
