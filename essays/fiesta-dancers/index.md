@@ -18,11 +18,9 @@ How can a piece of art remembered for its "ugliness" and "earthiness" hold such 
 
 Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
-## Main Story
+## The Story of Luis Jimenez
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
-
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
+Luis Jimenez, born in 1940 in El Paso, Texas, was a famous Chicano artist who pushed boundaries and expressed his culture through his works of art. By the early 1970s, he was working as a solo artist in El Paso, until deciding to move to New Mexico in 1972. He continued his works, producing the Fiesta Jarabe, or more commonly known as the Fiesta Dancers in 1996, until tragically passing away in his studio in 2006. His works portray two individuals, a male and female, posed ready to dance as a tribute to the Southwest working-class people.
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
@@ -31,13 +29,13 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption="This is an early sketch of what the Fiesta Dancers would soon come to be. She is one of a few that Jimenez made prior to the making of the Fiesta Dancers. Eduardo Fuss Photograph Collection (PICT 2011-001), Center for Southwest Research and Special Collections, University of New Mexico Libraries"
+  image-path="female-fiesta-dancer.jpg"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
-## What Changed
+## Origins of the Fiesta Dancers and the Outcry Surrounding Them
 
 Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
 
