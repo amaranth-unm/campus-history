@@ -7,14 +7,14 @@ header-image: fiesta-dancers.jpg   # the filename of your own image
 header-caption: New Mexico Digital Archives
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+card-description: The origins of "Festejo", or Fiesta dance and song originate from a want for freedom, happiness, and a life free from persecusion. The works of Luis Jimenez capture the beauty and message in his sculptures "Fiesta Dancers".
+start:  1940                                 # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
 ---
 
-This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
+How can a piece of art remembered for its "ugliness" and "earthiness" hold such importance to not only a college, but a community so often misplaced and mistreated by the public? This is the question that surrounds the origins and formations of this article. Luis Jimenez showed through his work the importance for people like him to continue to create artwork that creates outcry, while also showcasing the continued prejudice that surrounds himself and his people. 
 
 Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
