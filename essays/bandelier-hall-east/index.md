@@ -23,14 +23,14 @@ In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requ
   class="img-center"
   width="55%"
   caption="A notice to contractors that the University was looking for bids for building the new Dining Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15."
-  image-path="BiddingBegun.png"
+  image-path="bidding-begun.png"
 %}
 
 {% include images/figure.html
   class="img-center"
   width="55%"
   caption="All 9 construction bidders for the Dining Hall, and their dollar amounts. Center for Southwest Research, Facility Planning Archives 028, Box #15."
-  image-path="BiddingPrices.jpg"
+  image-path="bidding-prices.jpg"
 %}
 
 The building was complete by the ending of 1930. The Dining Hall was put in a corner, between the roads of Ash and Terrace, where many buildings are still at the slight angle that Ash used to run through Campus. It was chosen to be placed there for its centering between dormitories at the time. The hall became the main dining hall in the beginning of 1931, during the Spring semseter. In the end, the building's price increased from its original bid of $38,275 to $43,665.
@@ -46,7 +46,7 @@ The building was complete by the ending of 1930. The Dining Hall was put in a co
   class="img-center"
   width="55%"
   caption="The original building floor plan, under name building #8, most likely created in 1950s during mild renovations for Language Department. The faded out part of the drawing is Bandelier Hall West, connected by a walkway. Center for Southwest Research, Facility Planning Archives 028, Box #15"
-  image-path="BuildingFloorPlan.png"
+  image-path="building-floorplan.png"
 %}
 
 However, only a year later, contractors and staff were complaining of the University's attempt to save money, with temperature control issues, mostly related to the ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judical system until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s contstruction progress, as the building remained unstuccoed for much of its first year, creating "an eyesore" on campus. 
