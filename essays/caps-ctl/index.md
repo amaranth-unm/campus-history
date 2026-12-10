@@ -105,13 +105,49 @@ Due to a technical issue, the original recording of my interview with Dr. Susan 
 
 ## AI–Archive Comparison
 
+Despite having extremely limited information available about the origins of the CAPS program, the AI essay did a decent job at manufacturing the story. The AI essay got the facts right in that the CAPS program started in 1979 and that it did eventually merge into one program under the title CTL. It also documented some of the available resources to undergraduate students over the years. What it couldn’t capture were the many perspectives involved in the CAPS program before, during, and even after its completion of the program as being CAPS and then merging into CTL. Starting from what one would assume would be the primary source of perspectives, the student, is apparent only by the mention of services offered to them. The essay also failed to point out that the current CTL and formerly CAPS program, was also targeted towards educators wanting to improve their skills in teaching and learning. In fact, from the beginning of this program, working out the best ways to convey knowledge was one of its main focuses. Essentially, the program was heavily focused on self-improvement so that it could be more efficient at what its intended purpose was meant to provide, tutoring. 
+
+I also think that some of the most important instituting facts are completely gone from the narrative. The CAPS program originally started out as a mandatory remedial course for some students attending UNM. After adjustment to UNM’s admittance policy the program had to make changes and transitioned into a tutoring program. The finer details of this history would be almost lost entirely if not for the information gathered from firsthand accounts. After my interview with Dr. Susan Deese-Roberts, it was made obvious to me that most of the information about CAPS has been delicately pieced together through the bits and pieces of information that current UNM faculty and students have access to. “The institutional roots of undergraduate academic assistance at UNM trace back to 1979”. This quote from my AI essay, as an example, did get the date right, technically, for the beginning of the CAPS program, but misses the nuances of administration policies that led to its inception that started years prior in 1977.
+
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- *Accreditation Self-Study Report*. University of New Mexico, spring 2009, [Report](https://accreditation.unm.edu/docs/archives/unm-self-study-final-2009.pdf).
+
+- Deese-Roberts, Susan. Email to the author. Nov. 2026.
+
+- Deese-Roberts, Susan. Personal interview. 1 Dec. 2026. Interview notes reconstructed from memory following a recording failure.
+
+- Deese-Roberts, Susan. Written comments on “Learning How to Teach: The History and Legacy of CAPS at UNM.” 6 Dec. 2026.
+
+- Gonzales, Carolyn. “Libraries and Learning Centers Working Together.” *Campus News*, 6 May 2002. UNM Vertical Files, “CENTERS—Center for Academic Program Support,” Center for Southwest Research and Special Collections, University of New Mexico Libraries, Albuquerque.
+
+- Landon, Susan. “UNM Will Broaden Basic Skills Remedial Program.” *Albuquerque Journal*, 22 Aug. 1979. UNM Vertical Files, “CENTERS—Center for Academic Program Support,” Center for Southwest Research and Special Collections, University of New Mexico Libraries, Albuquerque.
+
+- Peat, Savannah. “Center for Teaching and Learning Earns Top-Level Certification.” *UNM Newsroom*, 10 Mar. 2023. [Article](https://news.unm.edu/news/center-for-teaching-and-learning-earns-top-level-certification).
+
+- Ramirez, Abigail. “CAPS Hosts Workshops to Get Students' Minds, Study Habits in Gear.” *New Mexico Daily Lobo*, 10 Nov. 2008, p. 3. Newspaper clipping, Center for Southwest Research and Special Collections, University of New Mexico Libraries, Albuquerque.
+
+- Sanford, Daniel R. Email to the author. Nov. 2026.
+
+- *State of Academic Affairs Report*. University of New Mexico, Office of the Provost, fall 2012. [Report](https://provost.unm.edu/resources-and-reports/docs/archive/state-of-academic-affairs1.pdf).
+
+- “Statement on Developments in the Remedial Programs.” University of New Mexico, undated. UNM Vertical Files, “Remedial Academic Programs,” Public Affairs 047, Center for Southwest Research and Special Collections, University of New Mexico Libraries, Albuquerque.
+
+- Stotts, Al. “Good Grades for Basic Skills.” *UNM Alumnus*, Jan. 1980, p. 7. UNM Vertical Files, “CENTERS—Center for Academic Program Support,” Center for Southwest Research and Special Collections, University of New Mexico Libraries, Albuquerque.
+
+- “Supplemental Instruction (SI).” *Center for Teaching and Learning*, University of New Mexico. [Website](https://ctl.unm.edu/undergraduate-students/supplemental-instruction/index.html). Accessed 5 Dec. 2026.
+
+- *UNM Catalog 2005–2006*. University of New Mexico, 2005. [Catalog](https://registrar.unm.edu/UNM%20Catalog/2005-06Catalog.pdf).
+
+- “UNM Center for Teaching and Learning to Combine Functions.” *UNM Newsroom*, 9 July 2015. [Article](https://news.unm.edu/news/unm-center-for-teaching-and-learning-will-combine-functions).
+
+- UNM Office of the Registrar. *1975–76, 1976–77 General Issue—Bulletin*. University of New Mexico, 1975. *UNM Digital Repository*. [Bulletin](https://digitalrepository.unm.edu/course_catalogs/85/).
+
+- “UNM's Center for Teaching and Learning Debuts New Website.” *UNM Newsroom*, 16 Feb. 2022. [Article](https://news.unm.edu/news/unm-s-center-for-teaching-and-learning-debuts-new-website).
+
+- Wentworth, Karen. “Preparing Students to Navigate a Shape Shifting World.” *UNM Newsroom*, 6 Oct. 2014. [Article](https://news.unm.edu/news/preparing-students-to-navigate-a-shape-shifting-world).
 {% endcapture %}
 
 {% include typography/bibliography.html
-  title="Bibliography"
-  content=bibliography
+    title="Bibliography"
+    content=bibliography
 %}
