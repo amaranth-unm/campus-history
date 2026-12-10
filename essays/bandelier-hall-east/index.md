@@ -11,13 +11,13 @@ start: 1929
 # Leave this line as it is.//
 layout: essay
 ---
-If you have seen this old building, you would know it may look its age. However, you may not have known of its original roots. Since its founding in 1930, Bandelier Hall East has been a adaptable building, having supported many different departments, centers, and purposes. 
+Many pass by this historic building on the University of New Mexico's Campus every day. However, few know of its original roots. Since its founding in 1930, Bandelier Hall East has been a adaptable building, having supported many different departments, centers, and purposes. Today, we explore it's history and origins.
 
 From 1930, when the University of New Mexico opened it's new Dining Hall, till it was made obsolete in 1957. In 1957, the Language Department at UNM transfered to the building, gave it a new name as Joaquin Ortega Hall, and made it their own, until a new Ortega hall was founded in 1971. After the move, the hall was rennamed a final time to its present name, Bandelier Hall East. From 1971 to 1984, the hall become the Center of Registration for all students, aiding in it's central location on campus. In 1984, a rising Geography department at UNM was looking for a new home, and found some good bones were Bandelier Hall stood. They renovated the hall to the Geography Department's specifications in 1984, before they moved into the hall.
 
 ## The Dining Hall
 
-In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The Unviersity received a total of 9 bids, chosing the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after, but construction and maintence quickly began to run into issues. Additionally, the stock market crash of 1929 and following Great Depression made construction of the building change dramatically from its original plan.
+In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The Unviersity received a total of 9 bids, chosing the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after, but construction and maintence quickly began to run into issues. Additionally, the stock market crash of 1929 and following Great Depression made the cost of the construction of the building change dramatically from its original plan.
 
 {% include images/figure.html
   class="img-center"
@@ -33,7 +33,7 @@ In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requ
   image-path="BiddingPrices.jpg"
 %}
 
-The building was complete by early spring of 1930, and opened shortly after, during that spring semester. The Dining Hall was put in a corner, between the roads of Ash and Terrace, where many buildings are still at the slight angle that Ash used to run through Campus. It was chosen to be placed there for its centering between dormitories at the time.
+The building was complete by the ending of 1930. The Dining Hall was put in a corner, between the roads of Ash and Terrace, where many buildings are still at the slight angle that Ash used to run through Campus. It was chosen to be placed there for its centering between dormitories at the time. The hall became the main dining hall in the beginning of 1931, during the Spring semseter. In the end, the building's price increased from its original bid of $38,275 to $43,665.
 
 {% include images/figure.html
   class="img-center"
@@ -45,7 +45,7 @@ The building was complete by early spring of 1930, and opened shortly after, dur
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="The original building floor plan, under name building #8, most likely created in 1950s during mild renovations for Language Department. The faded out part of the drawing is Bandelier Hall West, conntected by a walkway. Center for Southwest Research, Facility Planning Archives 028, Box #15"
+  caption="The original building floor plan, under name building #8, most likely created in 1950s during mild renovations for Language Department. The faded out part of the drawing is Bandelier Hall West, connected by a walkway. Center for Southwest Research, Facility Planning Archives 028, Box #15"
   image-path="BuildingFloorPlan.png"
 %}
 
