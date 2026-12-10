@@ -33,21 +33,14 @@ Luis Jimenez, born in 1940 in El Paso, Texas, was a famous Chicano artist who pu
   image-path="female-fiesta-dancer.jpg"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
-
 ## Origins of the Fiesta Dancers and the Outcry Surrounding Them
 
 As mentioned previously, Jimenez created the Fiesta Jarabe as a tribute to the Southwestern working-class people. Fiesta dancing has an Afro-Peruvian origin, having been created out of a combined celebration of freedom from slavery. It signifies freedom, independence, individuality, and creativity. Through his creations, Jimenez showcased the discrimination often faced by his people while also representing them and cementing them alongside history. After the Fiesta Dancers were finished, some of the public found his art "ugly" or "inelegant" and criticized his choice of creations. However, he stuck by his works and emphasized the message of his work even more through the outcry of the public. 
 
-<!-- Carousel: use when you have three or more images that belong together but do not
-     each need their own paragraph. Images are split on commas, captions on the | character.
-     Carousel captions are plain text: Markdown links will NOT work here, so write out
-     the collection name and box number instead of linking. -->
-
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Outcry by Public in 1996. Source: The Albuquerque Tribune Newspaper 
+  caption="Outcry by Public in 1996. Source: The Albuquerque Tribune Newspaper" 
   image-path="ugly-article.jpg"
 %}
 ## Evidence
