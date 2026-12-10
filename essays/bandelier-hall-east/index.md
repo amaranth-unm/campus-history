@@ -57,7 +57,7 @@ After the 1950 opening of Mesa Vista Hall, the Dining Hall became only the Girl'
 
 In 1957, the Language department took over the Old Dining Hall, and renopened it as 'Joaquin Ortega Hall' the following year on June 11th, 1958. Students were able to use a new electronic language tools, and were able to take 'modern languages' of Spanish, German, and French. 
 
-However, it was quickly understood by the growing department that the hall was too small for so many students, quoting "2650 
+However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, requesting a larger building by 1964.
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
      Carousel captions are plain text: Markdown links will NOT work here, so write out
