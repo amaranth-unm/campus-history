@@ -46,7 +46,7 @@ Among the graduate assistants working at the Skills Center in 1979 was Susan Dee
 
 ## Learning How to Teach
 
-Deese-Roberts and her tutors put a lot of effort into workshopping the different ways of teaching a subject to undergraduates needing assistance. Over time, training and strategies were developed to accommodate the different academic needs of students. Susan explained to me that learning a subject is not going to be the same for any two individuals. Learning different approaches to teaching became one of the core focuses of the CAPS program.
+Deese-Roberts and her tutors put a lot of effort into workshopping the different ways of teaching a subject to undergraduates needing assistance. Over time, training and strategies were developed to accommodate the different academic needs of students. She explained to me that learning a subject is not going to be the same for any two individuals. Learning different approaches to teaching became one of the core focuses of the CAPS program.
 
 Through the development of these trainings and strategies, the CAPS program at UNM was recognized as the thirteenth tutoring training program certified by the National College Reading and Learning Association (written comments). The program’s growing reputation for developing effective teaching strategies began to attract interest from other educational institutions. Deese-Roberts recalled that the program drew interest in “college[s] and universities in the state, region, and nation as well as vocational schools.” (written comments). These individuals outside of UNM were interested in acquiring better techniques for teaching vocational skills like welding, plumbing, electrical work, and so much more (interview).
 
