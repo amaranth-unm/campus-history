@@ -34,7 +34,7 @@ The big stadium was built on a very tight budget and required some pretty clever
 
 {% include images/figure.html
   class="img-center"
-  width="55%"
+  width="100%"
   caption="Aerial photograph from the 1960 dedication program showing the bisected oval earthwork bowl at the completion of Phase I of construction, with the dark line through the center marking the trench for the sprinkler system. It visually documents how UNM excavated and shaped the stadium bowl out of graded earth and embankments rather than building a costly elevated steel structure. Citation: University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico."
   image-path="Stadium-Construction.jpg.jpg"
 %}
