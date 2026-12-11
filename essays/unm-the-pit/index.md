@@ -7,22 +7,21 @@ header-image: unm-the-pit.jpg   # the filename of your own image
 header-caption: Stadium Journey, The Pit.
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+card-description: The Pit was not always the arena we know today. It started with an idea for a new basketball arena at UNM. But why did the university need a new one, and how did it become The Pit?
+start: 1957                                  # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
 ---
 
-This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
+Before The Pit was built, UNM's basketball team played at Johnson Gym. But as the university looked toward the future, a new arena was planned. What made UNM decide to build The Pit, and how did it become the arena we know today?
 
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
-## Main Story
+## Before The Pit
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
+Before The Pit became UNM's basketball arena, the team played at Johnson Gym. Johnson Gym was built in 1957 and cost $2.5 million. It was an important part of UNM basketball before the university planned a new arena.
 
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
+As the university looked toward building something bigger, the idea for a new basketball arena began. This would eventually become University Arena, which we now know as The Pit.
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
@@ -31,8 +30,8 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption= "This photograph shows the what was the new University Arena, which is now known as The Pit. Source: UNM Archives, Athletics Arena - The Pit, Box 5."
+  image-path="university-arena.jpg"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
