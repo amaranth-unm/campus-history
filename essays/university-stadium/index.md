@@ -7,34 +7,14 @@ header-image: university-stadium-sign.jpg   # the filename of your own image
 header-caption: Collection ZIM CSWR UNM Archives UNMA 028 Box 14  Number acc 028 014 004
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+card-description: Built on a cost-saving dirt-berm design and constructed in September 1960 as a cross-border matchup against the National University of Mexico, UNM’s University Stadium soon became a topic of debate over institutional priorities when proposals for a $7 million expansion clashed with a projected state budget shortfall in 1985.  From early foreign relations to fierce public debate, this Stadium shows how university expansion can spark struggles over public funding, athletics, and the academic mission in New Mexico.
+start:1958                                   # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
 --- 
+In the late 1950s, UNM had outgrown Zimmerman Field, which was the primary field for home games at the time. The crowds that came to see the nationally ranked Lobo Football teams were a clear indicator that a larger stadium was needed. At the same time, the UNM administration was considering that the field would serve better as land for future classrooms as the University grew. The solution to both of these problems was a land swap with the Albuquerque Public Schools (APS). UNM was able to obtain land 10 blocks southeast of campus, which would provide plenty of room for parking and traffic access. 
 
-Nestled nearly a mile high at an elevation of 5,100 feet in Albuquerque, New Mexico, University Stadium has served as the proud home of the University of New Mexico (UNM) Lobos football team for over six decades. 
-Origins and Construction (1958–1960)
-Prior to 1960, the Lobos played their home games at Zimmerman Field on the main campus. By the late 1950s, the growing university needed a modern athletic facility. Groundbreaking for the new venue took place in 1958 on UNM’s south campus. Designed by the architectural firm W.C. Kruger and Associates, the stadium utilized a unique "berm" style. Rather than relying on an expensive elevated steel superstructure, builders poured steel-reinforced concrete directly onto the earth carved into the local arroyo landscape. The initial construction cost approximately $4 million and yielded an opening capacity of 30,000 spectators. 
-The stadium officially opened on September 17, 1960, with the Lobos decisively defeating the University of Mexico 77–6 (some historical accounts alternatively reference an early game against arch-rival New Mexico State). 
-Expansion and Evolution
-Over the years, University Stadium underwent multiple phases of expansion and modernization to accommodate growing crowds and elevate the fan experience:
-•	1976: Prompted by strong local support and athletic leadership under Lavon McDonald, a new press box featuring private suites was constructed on the west side.
-•	The 1990s & 2001: Construction added the L.F. "Tow" Diehm Facility, housing locker rooms, training areas, and athletic offices. Major renovations ahead of the 2001 season pushed capacity past 37,000 and integrated state-of-the-art video boards. Capacity peaked near 40,000 in the late 2000s before settling at its current official capacity of 39,224. 
-•	2012: After 52 seasons of natural grass, the university replaced the playing surface with high-grade synthetic FieldTurf, later named Turner & Margaret Branch Field. 
-Notable Events and Attendance Records
-While the stadium's primary purpose is hosting UNM Lobo football, it has played host to several milestone sporting events and historic gatherings:
-•	Record Attendance: The highest-ever crowd at University Stadium was recorded on September 17, 2005, when 44,760 fans packed the stands to watch the Lobos face instream rival New Mexico State.
-•	Postseason Play: The venue hosted the NCAA Division II Football Championship game—then called the Zia Bowl—in December 1979 and December 1980. Since December 2006, it has been the permanent home of the annual New Mexico Bowl. 
-•	Soccer Matches: The stadium has occasionally transitioned into a soccer pitch, hosting notable international fixtures, including a U.S. women's national team World Cup qualifier against Mexico in May 2004 and a U.S. men's national team friendly against Honduras in March 2005. 
-•	Concerts: Beyond sports, University Stadium has welcomed massive entertainment acts, highlighted by historic stadium tours from Santana (1974), Metallica (1994), and a memorable performance by The Rolling Stones during their Bridges to Babylon Tour on October 30, 1997, drawing a crowd of over 34,000. 
-Corporate Naming Rights
-From 2017 to 2020, the facility was temporarily renamed Dreamstyle Stadium as part of a corporate naming-rights agreement with a local remodeling company. Following a corporate dispute in September 2020, the venue reverted to its historic and current moniker, University Stadium. 
-Sources
-•	University of New Mexico Athletics (GoLobos.com): Official records, historical schedules, and facility data.
-•	Wikipedia & American Football Fandom: Comprehensive architectural timelines, historical seating capacities, and attendance milestones.
-•	Ballparks.com & Stadium Journey: Archival construction statistics, engineering notes (berm-style construction), and renovation histories.
 
 
 This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
@@ -47,6 +27,7 @@ Use this section to tell the most important part of the history. Keep paragraphs
 
 Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
 
+The big stadium was built on a very tight budget and required some pretty clever engineering. The initial architectural concepts for a fan-shaped stadium were simply too expensive. The design was eventually changed to a rectangular-shaped stadium. UNM President Tom L. Popejoy suggested the builders use dirt filled embarkments instead of the elevated concrete and steel structure to support seating. The 1960 dedication program states that the dirt fill approach kept the cost at about $20 per seat (less than half the $40 to $80 per seat that would be typical of such a stadium) and kept the total construction cost within the design budget allowance of about $600,000 with the end zones left open for future expansion. The stadium was designed by Santa Fe architects W. C. Kruger and Associates. Phase I excavation was done by Universal Grading Company, general construction by George A. Rutherford, Inc., the concrete was supplied by Yucca Transit Mix Company, the turf was planted with Bermuda and rye by M. F. Fifield and the UNM Physical Plant Department and the lighting system consisted of 384 floodlights over 12 poles.
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
      next to index.md. -->
