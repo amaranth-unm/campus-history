@@ -53,9 +53,9 @@ However, only a year later, contractors and staff were complaining of the Univer
 
 After the 1950 opening of Mesa Vista Hall, the Dining Hall became only the Girl's Dining Hall, and following the 1957 opening a girl's dormitory, the Dining Hall had become obsolote and became known as the Old Dining Hall. Plans were in development for what was going to happen to the Old Dining Hall, when the Modern Languages department requested the building be converted into their new office and language space.
 
-## Language & Registration
+## The Time for Language
 
-In 1957, the Language department took over the Old Dining Hall, and renopened it as 'Joaquin Ortega Hall' the following year on June 11th, 1958. Students were able to use a new electronic language tools, and were able to take 'modern languages' of Spanish, German, and French. 
+In 1957, the Language department took over the Old Dining Hall, and renopened it as 'Joaquin Ortega Hall' the following year on June 11th, 1958. Students were able to use a new set of electronic language tools, and were able to take the languages of Spanish, German, and French. 
 
 {% assign images =
 "inside-lab-1.png,
@@ -74,7 +74,7 @@ A New Sign for an Old Building" | split: ','
 {% assign captions =
 "An overview of some students listening to languages in the converted Joaquin Ortega Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15.|
 A student working on her listening writing skills at Joaquin Ortega Hall. Center for Southwest Research, Facility Planning Archives 028, Box #15.|
-Some of the options of languages that students could take in the hall. Center for Southwest Research, Facility Planning Archives 028, Box #15. | A sign showcasing the new hall to students. Center for Southwest Research, Facility Planning Archives 028, Box #15." | split: '|'
+Some of the options of languages that students could listen in the lab. Center for Southwest Research, Facility Planning Archives 028, Box #15. | A sign showcasing the new hall to students. Center for Southwest Research, Facility Planning Archives 028, Box #15." | split: '|'
 %}
 
 {% include images/carousel.html
@@ -83,37 +83,9 @@ Some of the options of languages that students could take in the hall. Center fo
   captions=captions
 %}
 
-However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, requesting a larger building by 1964.
-<!-- Carousel: use when you have three or more images that belong together but do not
-     each need their own paragraph. Images are split on commas, captions on the | character.
-     Carousel captions are plain text: Markdown links will NOT work here, so write out
-     the collection name and box number instead of linking. -->
+However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, requesting a larger building by 1964. A compliant arrived asking for the building of a new two-story addition to Bandelier Hall East by the Language department to continue the hall there for 15 more years. It was rejected, the Universtiy instead opting to begin building a new, larger building on the East side of Mitchell Hall. Thus, once the new Ortega Hall was completed in 1971, the old Ortega hall was once again left with no purpose, and a shared name.
 
-{% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
-%}
-
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
-%}
-
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
-
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
-
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
+To differ the two Ortegas from each other, the University planners decided that if the hall was going to be nammed after another hall, it should at least be the one it is adjacent to, and renamed the hall to its current name; Bandelier Hall... East, after its adjacent neighbor, Bandelier Hall, in which after the renaming became Bandelier Hall West. The two Bandelier Halls are named after Swiss-born explorer and archeologist Adolph Bandelier, who immigrated to the Americas early as a child, and spent his life exploring the American Southwest, especially focusing in  from 1880 until his death in 1914.
 
 ## Evidence
 
