@@ -93,6 +93,14 @@ In 1971, registration moved into Bandelier Hall East, allowing all students to r
 
 In 1984, the Geography Department requested and was approved to move into Bandelier Hall East, as the new Advisement building was soon to be completed, where registration would occur from afterwards. The Geography Department was the first to request and internal design change from its original bones as a dining hall, requesting two different designs for its upcoming offices, labs, and seminar rooms. The chosen design, drawing 2, became published, and was 
 
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Drawing 2 that the Geography Department submitted. This plan is the current floor plan of the present day Bandelier Hall East. Center for Southwest Research, Facility Planning Archives 028, Box #15."
+  image-path="bandelier-geographydesign.png
+"
+%}
+
 
 ## AI on Bandelier Hall
 
