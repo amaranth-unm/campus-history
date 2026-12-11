@@ -22,7 +22,7 @@ This first paragraph should give readers a quick way into your topic. Start with
 
 Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
-## Main Story
+## Stadium Construction
 
 Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
 
@@ -33,11 +33,12 @@ The big stadium was built on a very tight budget and required some pretty clever
      image-path is just the filename: upload your images into this essay's folder,
      next to index.md. -->
 
-{% include images/figure.html
+{% include images/figure.html 
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="popejoy-letter.jpg"
+  caption=UNM Regent Dr. L. H. Wilkinson turning dirt with a shovel at the stadium groundbreaking, joined by Boosters Club President Ed Jory, Regents President Finlay MacGillivray, UNM President Tom L. Popejoy, and Athletic Director Pete McDavid. It shows the combined backing of university leadership, regents, and community boosters behind moving Lobo football off main campus. 
+  University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico.
+  image-path="Wilkinson-groundbreaking.jpg
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
