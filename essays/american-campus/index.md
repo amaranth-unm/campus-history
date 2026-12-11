@@ -1,28 +1,25 @@
 ---
 # Change these five lines as soon as you copy this starter.
-title: Your Essay Title
-author: Your Name
-category: Starter Essay                  # change to a category from the student guide
+#Jesus, Mary, St. Carlo Acutis, pray for me.  This has been the most harrowing assignment of my school career.  
+title: American Campus
+author: Isaac Heider
+category: Dormitory                 # change to a category from the student guide
 header-image: sample-archive-photo.jpg   # the filename of your own image
-header-caption: Replace with where your header image came from. Plain text only, no links.
+header-caption: Casas Del Rio,Pecos building
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
+card-description: American Campus is a company which provides alternatives to traditional dorms, namely Lobo Village and Casas Del Rio, which are both more similar to apartments than to traditional dorms
 start:                                   # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
 ---
 
-This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
-
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
+In March of 2011, Lobo Village opened, the first of its kind private dormitory for the University of New Mexico.  As opposed to a traditional dorm, this off-campus housing development, with a rent of $499 per month, offered much more comfortable accomidations, including a private pool, to residents who signed on.  American Campus Communities Inc., the company who build and operates the dormitory, would go on to expand its relationship with UNM, opening Casas Del Rio in October, 2012.  
 
 ## Main Story
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
-
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
+The American Campus company itself was founded in Bee Cave, Texas in 1993, and began contracting with major universities around the country to build and operate their residence halls.  In 2010, they spread to New Mexico, starting work on Lobo Village, a private dormitory outside of campus, which operated more like an apartment than a normal dormitory.  In the Spring of 2011, Lobo Village opened as an 864-bed, 214-unit housing complex.  In December of the previous year, the UNM Board of Regents negotiatede a deal with the company to continue and expand their original agreement, this time contracting to construct an on-campus development, Casas Del Rio, which opened in October, 2012.  
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
@@ -31,69 +28,33 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption="An early digital rendering of Casas Del Rio: UNM News Article, 2011"
+  image-path="casas-earlymodel.png"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
 ## What Changed
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+When Lobo Village opened in 2011, it already had attracted the intrest of many UNM students, and launched an advertising campaign across the university, with residence workshops being held in the Student Union Building.  When Lobo Village opened, the higher-class accomodations were noted, with the UNM Vice President of Student Affairs going on record saying 
 
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+{% include typography/aside.html
+  class="center"
+  text="I was an undergraduate in southwest Texas, where the humidity is always high. We didn't even have air conditioning. I'd sure like to be a student now. - Vice President of Student Affairs Eliseo Torres, UNM News Article, 2011"
 
-<!-- Carousel: use when you have three or more images that belong together but do not
-     each need their own paragraph. Images are split on commas, captions on the | character.
-     Carousel captions are plain text: Markdown links will NOT work here, so write out
-     the collection name and box number instead of linking. -->
-
-{% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
 %}
+ 
+As American Campus continued their partnership, they announced in 2011 their Casas Del Rio project, which expanded the UNM resident population by around 1000 beds.  The Casas Del Rio development cost American Campus 39 million dollars.  
 
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
-%}
+Throughout the history of the American Campus partnership with UNM they have increased their prices, however.  In 2011, rent at Lobo Village was only 499 dollars per month, wheras now, depending on room layout, it can reach $789 per month.  This raises questions regarding the privatization of college dormitories, as the cost does become prohibitive at a certian point.  UNM, however, seems to have no plans to fully privatize the dormitories, but instead aims to continue the current model with both school-run and private dormitories.  
 
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
 
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
 
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
-## Evidence
-
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
-
-<!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
-     is over 1200px tall and swallows the screen, so center it and leave it near 55%.
-     Keep it centered, not floated. -->
-
-{% include images/figure.html
-  class="img-center"
-  width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
-%}
-
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
 
 ## Why This History Matters
 
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
+American Campus offers a unique service to universities, offering to invest in constructing private dormitories with more amenities, as a private option for students.  This is not only an isolated service, however, as the idea of privatization, and semi-privatization of public services is one of the most important debates in American politics, and the model that American Campus practices allows for an expansion of UNM residency, while simultaneously creating greater competition within the UNM residency system.  This also directly affects students, as their choice of residency while attending UNM, be it at home, in a traditional dorm, or in a private dorm, directly affects their entire college experience, and especially their wallets.  
 
 {% capture bibliography %}
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
