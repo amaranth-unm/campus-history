@@ -16,7 +16,6 @@ layout: essay
 
 How can a piece of art remembered for its "ugliness" and "earthiness" hold such importance to not only a college, but a community so often misplaced and mistreated by the public? This is the question that surrounds the origins and formations of this article. Luis Jimenez showed through his work the importance for people like him to continue to create artwork that creates outcry, while also showcasing the continued prejudice that surrounds himself and his people. 
 
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
 ## The Story of Luis Jimenez
 
@@ -45,8 +44,6 @@ As mentioned previously, Jimenez created the Fiesta Jarabe as a tribute to the S
 %}
 ## Evidence
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
-
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
      Keep it centered, not floated. -->
@@ -58,16 +55,16 @@ Use this section to show readers a document, not just a photograph. Scanned lett
   image-path="newspaper-clipping.jpg"
 %}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+Rembered as the "Godfather of Chicano Art", this article details the many accomplishments and accolades of Jimenez's life. Starting from small beginnings and working his way into history, Jimenez created a new style of art that not only represented Jimenez's culture, but his livelihood and personality. He molded his way into history through his vivid and expressive sculptures that cemented himself into Chicano history as a pioneer. 
 
 ## Why This History Matters
 
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
+Nowadays we're flooded with endless amounts of artwork through the usage of Ai, and we tend to lose the touch of humanity that makes art truly special. People like Jimenez push through that boundary of recycled images and create something that has true meaning and value to the world around it. The Fiesa Jarabe represent the working-class people that express their freedom through dance, music, expression, and individuality. Their vibrant colors on their clothings showcase the beauty in art that is expressed not just through dance, but fabrics and foods. This freedom of expression ties to the very message of the University, "Each of us defines all of us". Through our individual struggles, we connect to one another and become a community. 
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- Museum, U. A. (n.d.). Luis Jimenez: In the UNMAM collection of UNM art museum. Retrieved December 10, 2026, from https://artmuseum.unm.edu/luis-jimenez/
+- Eduardo Fuss Photograph Collection (PICT 2011-001), Center for Southwest Research and Special Collections, University of New Mexico Libraries
+- Wikipedia Contributors. (2024, September 8). Festejo. Wikipedia; Wikimedia Foundation.
 {% endcapture %}
 
 {% include typography/bibliography.html
