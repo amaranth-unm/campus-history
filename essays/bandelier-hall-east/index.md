@@ -109,7 +109,7 @@ In 1984, the Geography Department requested and was approved to move into Bandel
 "
 %}
 
-Today, there is not much records detailing present day events. There have been no major changes, with minor renovations. A 2018 renovation was the largest so far, redoing AC, bathrooms, and ensuring the building was doing well. The story of Bandelier hall has changed mulitple times, 
+Today, there is not much records detailing present day events. There have been no major changes, with minor renovations. A 2018 renovation was the largest so far, redoing AC, bathrooms, and ensuring the building was doing well. Throughout 2023 and 2024, the hall has undergone multiple office and safety renovations, with a ~700k renovation approved in July 2024. As the history shows, as the story of Bandelier Hall continues to grow with the University of New Mexico's needs, it has proven time and time again that it will continue to meet those needs, as it approaches it's 100 Birthday.
 
 ## AI on Bandelier Hall
 
@@ -124,9 +124,10 @@ UNM Department of Geography and Environmental Studies, “Bandelier Hall East Re
 
 University of New Mexico, “UNM Building List by Campus, by Building Name.” Official building inventory
 
-UNM Board of Regents Finance and Facilities Committee, “Bandelier Hall East — Fire Alarm & Protection Addition” (October 18, 2023). 2023 project documentation
+UNM Board of Regents, “Bandelier Hall East Interior Renovations” (May 2024). 2024 Board of Regents documentation
 
-UNM Board of Regents, “Bandelier Hall East Interior Renovations” (May 2024). 2024 Board of Regents documentation- Replace this with your second source.
+University of New Mexico. Dept. of Facility Planning Records, 1889-Present, collection UNMA 028,Box 15. Center for Southwest Research, University Libraries, University of New Mexico.
+
 
 {% endcapture %}
 
