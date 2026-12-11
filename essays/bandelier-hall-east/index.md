@@ -17,7 +17,7 @@ It began with a plagued Dining Hall, ill-riden with foul refrigeration and bad l
 
 ## The Dining Hall
 
-In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The University received a total of 9 bids, chossing the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after, but construction and maintenance quickly began to run into issues. Additionally, the stock market crash of 1929 and following Great Depression made the cost of the construction of the building change dramatically from its original plan.
+In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The University chosethe cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after. However, the stock market crash of 1929 and following Great Depression made the cost of the construction of the building change dramatically from its original plan.
 
 {% include images/figure.html
   class="img-center"
@@ -85,13 +85,21 @@ Some of the options of languages that students could listen in the lab. Center f
 
 However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, requesting a larger building by 1964. A compliant arrived asking for the building of a new two-story addition to Bandelier Hall East by the Language department to continue the hall there for 15 more years. It was rejected, the University instead opting to begin building a new, larger building on the East side of Mitchell Hall. Thus, once the new Ortega Hall was completed in 1971, the old Ortega hall was once again left with no purpose, and a shared name.
 
-To differ the two Ortegas from each other, the University planners decided that if the hall was going to be named after another hall, it should at least be the one it is adjacent to, and renamed the hall to its current name; Bandelier Hall... East, after its adjacent neighbor, Bandelier Hall, in which after the renaming became Bandelier Hall West. The two Bandelier Halls are named after Swiss-born explorer and archeologist Adolph Bandelier, who immigrated to the Americas early as a child, and spent his life exploring the American Southwest, especially focusing in  from 1880 until his death in 1914.
+To differ the two Ortegas from each other, the University planners decided that if the hall was going to be named after another hall, it should at least be the one it is adjacent to, and renamed the hall to its current name; Bandelier Hall... East, after its adjacent neighbor, Bandelier Hall, in which after the renaming became Bandelier Hall West.
 
 ## A Turn in Purpose
 
 In 1971, registration moved into Bandelier Hall East, allowing all students to register for classes in a central location, instead of its previous location of Johnson Center/Field. It was a welcome move, but only lasted about 10 years, before another department was looking for a new house.
 
-In 1984, the Geography Department requested and was approved to move into Bandelier Hall East, as the new Advisement building was soon to be completed, where registration would occur from afterwards. The Geography Department was the first to request and internal design change from its original bones as a dining hall, requesting two different designs for its upcoming offices, labs, and seminar rooms. The chosen design, drawing 2, became published, and was 
+In 1984, the Geography Department requested and was approved to move into Bandelier Hall East, as the new Advisement building was soon to be completed, where registration would occur from afterwards. The Geography Department was the first to request and internal design change from its original bones as a dining hall, requesting two different designs for its upcoming offices, labs, and seminar rooms. The chosen design, drawing 2, became published, and is the present day hall floor plan. 
+
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Drawing 1 that the Geography Department submitted. This plan is the old floor plan of the dining hall. Center for Southwest Research, Facility Planning Archives 028, Box #15."
+  image-path="bandelier-geographydesign2.png
+"
+%}
 
 {% include images/figure.html
   class="img-center"
@@ -101,6 +109,7 @@ In 1984, the Geography Department requested and was approved to move into Bandel
 "
 %}
 
+Today, there is not much records detailing present day events. There have been no major changes, with minor renovations. A 2018 renovation was the largest so far, redoing AC, bathrooms, and ensuring the building was doing well. The story of Bandelier hall has changed mulitple times, 
 
 ## AI on Bandelier Hall
 
