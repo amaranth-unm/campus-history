@@ -64,15 +64,26 @@ This is a good place to connect your specific topic to a larger campus pattern: 
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
+  caption="Cover of the $1.00 souvenir program for the September 17, 1960 opener between the UNM Lobos and “Mexico U.” (National University of Mexico). Flying both the Mexican and U.S. flags above an illustration of the stadium bowl, it reflects how UNM framed the dedication game as a cross-border goodwill event. Citation: University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico."
+  image-path="Dedication-Program-Cover.jpg"
 %}
 
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
+{% include images/figure.html
+  class="img-center"
+  width="55%"
+  caption="Letter printed in the 1960 dedication program on Foreign Service of the United States of America letterhead from U.S. Ambassador to Mexico Robert C. Hill congratulating UNM President Tom L. Popejoy on the opening of University Stadium against the National University of Mexico. It demonstrates how the university and U.S. officials framed the September 17, 1960 opener as a gesture of international goodwill and neighborly relations between the United States and Mexico. Citation: University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico."
+  image-path="popejoy-letter.jpg"
+%}
 
-## Evidence
+
+
+## Expansion Debate: Athletics vs. Academics (1980’s)
+As UNM grew over the years, University Stadium became a point of interest over the University's priorities. After the addition of the west side press box and private suites in 1976, AD John Bridgers and Board of Regents President Jerry Apodaca were pushing for a rework of the 25-year-old stadium. Apodaca referred to the stadium without its press box as  "a glorified high school arena," which needed improved facilities. The State Legislature had rejected stadium funding earlier that year and Bridgers had a two phase, $7 million plan on the table. Phase I was to raise $2 million in private contributions from 80 donors ($25k each over 5 years) to take out the track, lower the playing field by 9 to 10 feet and add 4,000 sideline seats by September 1986. Phase II was to ask the Legislature for $5 million to add end zone seating and underground locker and weight rooms to bring the capacity to 45,000.
+
+These proposals were met with strong opposition from campus leadership and the local press. In September 1985, UNM President Tom Farer ranked the stadium renovation 7th out of 8 on NM’s priority list, with academics at the top. Editors from the Albuquerque Journal and the New Mexico Daily Lobo criticized the proposal to spend public funds on a stadium that rarely filled its 30,000-seat capacity (3-7 season), with the stadium already facing a $ 200 million revenue shortfall. The 1976 press box addition was cited as a failed investment. Faculty columnist Rick Berthold went so far as to mock Apodaca's plan to go to the legislators as a "private citizen" and to suggest that "the very heart of educational excellence is in the football stadium".
 
 Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
+
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
@@ -81,15 +92,18 @@ Use this section to show readers a document, not just a photograph. Scanned lett
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
+  caption="November 20, 1985 New Mexico Daily Lobo article by Johnny Moreno, “Bridgers’ New Idea: Stadium Expansion Not Dead” (p. 10), housed in MSS-1099-BC, Box 3, Folder 6 (“UNM Athletics, 1985”). Together with surrounding 1985 press clippings in the folder, it documents Athletic Director John Bridgers’s two-phase, $7 million remodeling proposal ($2 million private Phase I and $5 million state Phase II) and the ensuing public debate over prioritizing stadium expansion during tight state finances. Citation: Moreno, Johnny. “Bridgers’ New Idea: Stadium Expansion Not Dead.” New Mexico Daily Lobo, November 20, 1985, p. 10 (KIC Document (3).pdf). Phillip (Felipe) B. Gonzales Papers (MSS-1099-BC), Box 3, Folder 6 (“UNM Athletics, 1985”), Center for Southwest Research & Special Collections (CSWR), Zimmerman Library, University of New Mexico."
+  image-path="NM-Daily-Lobo.png"
 %}
 
 Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
 
-## Why This History Matters
+## Eventual Modernization
 
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
+Bridgers' 1985 vision for expanding the bowl was never realized, though UNM did do a bit of modernization in the subsequent decades. The L.F. “Tow” Diehm Athletic Facility was built in the 1990s and provided the much needed locker, training and office space. The renovations prior to the 2001 season took the seating capacity past 37,000 (it subsequently settled at 39,224 after a peak of just under 40,000) and the stadium saw a record attendance of 44,760 against New Mexico State on Sept 17, 2005. In 2012 UNM replaced the natural grass with synthetic FieldTurf (Turner & Margaret Branch Field). 
+
+
+## AI Comparison
 
 {% capture bibliography %}
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
