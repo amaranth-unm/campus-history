@@ -17,7 +17,7 @@ It began with a plagued Dining Hall, ill-ridden with foul refrigeration and bad 
 
 ## The Dining Hall
 
-In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The University chose the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after. However, the stock market crash of 1929 and following the Great Depression made the cost of the construction of the building change dramatically from its original plan.
+In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The University chose the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after. However, the stock market crash of 1929 and following the Great Depression made the cost and quality of the construction of the building change dramatically from its original plan.
 
 {% include images/figure.html
   class="img-center"
@@ -49,13 +49,13 @@ The building was completed by the end of 1930. The Dining Hall was put in a corn
   image-path="building-floorplan.png"
 %}
 
-However, only a year later, contractors and staff were complaining of the University's attempt to save money, with temperature control issues, mostly related to the ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judicial System until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s construction progress, as the building remained unstuccoed for much of its first year, creating "an eyesore" on campus. In 1933, minor renovations to food systems occured, and allowed the building to continue being used until 1957.
+However, only a year later, contractors and staff were complaining of the University's attempt to save money, with temperature control issues, mostly related to the ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judicial System until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s construction progress, as the building remained unstuccoed for much of its first year, creating "an eyesore" on campus. In 1933, minor renovations to food systems occurred, and allowed the building to continue being used until 1957.
 
-After the 1950 opening of Mesa Vista Hall, the Dining Hall became only the Girl's Dining Hall, and following the 1957 opening a girl's dormitory, the Dining Hall had become obsolote and became known as the Old Dining Hall. Plans were in development for what was going to happen to the Old Dining Hall, when the Modern Languages department requested the building be converted into their new office and language space.
+After the 1950 opening of Mesa Vista Hall, the Dining Hall became only the Girl's Dining Hall, and following the 1957 opening a girl's dormitory, the Dining Hall had become obsolete and became known as the Old Dining Hall. Plans were in development for what was going to happen to the Old Dining Hall, when the Modern Languages department requested the building be converted into their new office and language space.
 
 ## The Time for Language
 
-In 1957, the Language department took over the Old Dining Hall, and renopened it as 'Joaquin Ortega Hall' the following year on June 11th, 1958. Students were able to use a new set of electronic language tools, and were able to take the languages of Spanish, German, and French. 
+In 1957, the Language department took over the Old Dining Hall, and reopened it as 'Joaquin Ortega Hall' the following year on June 11th, 1958. Students were able to use a new set of electronic language tools, and were able to take the languages of Spanish, German, and French. 
 
 {% assign images =
 "inside-lab-1.png,
@@ -83,13 +83,13 @@ Some of the options of languages that students could listen in the lab. Center f
   captions=captions
 %}
 
-However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, requesting a larger building by 1964. A compliant arrived asking for the building of a new two-story addition to Bandelier Hall East by the Language department to continue the hall there for 15 more years. It was rejected, the University instead opting to begin building a new, larger building on the East side of Mitchell Hall. Thus, once the new Ortega Hall was completed in 1971, the old Ortega hall was once again left with no purpose, and a shared name.
+However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, requesting a larger building by 1964. A complaint arrived asking for the building of a new two-story addition to Bandelier Hall East by the Language department to continue the hall there for 15 more years. It was rejected, the University instead opting to begin building a new, larger building on the East side of Mitchell Hall. Thus, once the new Ortega Hall was completed in 1971, the old Ortega hall was once again left with no purpose, and a shared name.
 
-To differ the two Ortegas from each other, the University planners decided that if the hall was going to be named after another hall, it should at least be the one it is adjacent to, and renamed the hall to its current name; Bandelier Hall... East, after its adjacent neighbor, Bandelier Hall, in which after the renaming became Bandelier Hall West.
+To differentiate the two Ortegas from each other, the University planners decided that if this hall was going to be named after another hall, it should at least be the one it is adjacent to, and renamed the hall to its current name; Bandelier Hall... East, after its adjacent neighbor, Bandelier Hall, whcih after the renaming became Bandelier Hall West.
 
 ## A Turn in Purpose
 
-In 1971, registration moved into Bandelier Hall East, allowing all students to register for classes in a central location, instead of its previous location of Johnson Center/Field. It was a welcome move, but only lasted about 10 years, before another department was looking for a new house.
+In 1971, registration moved into Bandelier Hall East, allowing all students to register for classes in a central location, instead of its previous location of Johnson Center/Field. It was a welcome move, but only lasted about 10 years, before another department was looking for a new house...
 
 In 1984, the Geography Department requested and was approved to move into Bandelier Hall East, as the new Advisement building was soon to be completed, where registration would occur from afterwards. The Geography Department was the first to request and internal design change from its original bones as a dining hall, requesting two different designs for its upcoming offices, labs, and seminar rooms. The chosen design, drawing 2, became published, and is the present day hall floor plan. 
 
