@@ -13,11 +13,11 @@ layout: essay
 ---
 Many pass by this historic building on the University of New Mexico's Campus every day. However, few know of its original roots. Since its founding in 1930, Bandelier Hall East has been an adaptable building, having supported many different departments, centers, and purposes. Today, we explore its history and origins.
 
-It began with a plagued Dining Hall, ill-riden with foul refrigeration and bad looks, until it was retired in 1957. In 1957, the Language Department at UNM transferred to the building, and made it their own, until a new hall was founded in 1971. After the move, the hall was renamed a final time to its present name. From 1971 to 1984, the hall become the Center of Registration for all students, aiding in it's central location on campus. In 1984, a rising Geography department at UNM was looking for a new home, and found some good bones were Bandelier Hall East stood. They renovated the hall to the Geography Department's specifications in 1984, before they moved into the hall, allowing us to know how we got to the present day.
+It began with a plagued Dining Hall, ill-ridden with foul refrigeration and bad looks, until it was retired in 1957. In 1957, the Language Department at UNM transferred to the building, and made it their own, until a new hall was founded in 1971. After the move, the hall was renamed a final time to its present name. From 1971 to 1984, the hall became the Center of Registration for all students, aiding in it's central location on campus. In 1984, a rising Geography department at UNM was looking for a new home, and found some good bones where Bandelier Hall East stood. They renovated the hall to the Geography Department's specifications in 1984, before they moved into the hall, allowing us to know how we got to the present day.
 
 ## The Dining Hall
 
-In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University Investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The University chosethe cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after. However, the stock market crash of 1929 and following Great Depression made the cost of the construction of the building change dramatically from its original plan.
+In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requested that the University investigate into constructing a new dining hall, to replace an aging facility at the Custodian's Cottage, which had served as dining hall since 1902. The University investigated, and chose a design firm, George William Incorporated, to design the new Dining Hall. They completed their plans in early 1929, and proceeded to open bidding shortly after. The University left bidding open until September 14th, 1929 at 10:00am Mountain Time. The University chose the cheapest bid by Edward Lembke and Co, who bid $38,275. Construction began shortly after. However, the stock market crash of 1929 and following the Great Depression made the cost of the construction of the building change dramatically from its original plan.
 
 {% include images/figure.html
   class="img-center"
@@ -33,7 +33,7 @@ In the late 1920s, University of New Mexico President, Dr. James Zimmerman, requ
   image-path="bidding-prices.jpg"
 %}
 
-The building was complete by the ending of 1930. The Dining Hall was put in a corner, between the roads of Ash and Terrace, where many buildings are still at the slight angle that Ash used to run through Campus. It was chosen to be placed there for its centering between dormitories at the time. The hall became the main dining hall in the beginning of 1931, during the Spring semester.
+The building was completed by the end of 1930. The Dining Hall was put in a corner, between the roads of Ash and Terrace, where many buildings are still at the slight angle that Ash used to run through Campus. It was chosen to be placed there for its centering between dormitories at the time. The hall became the main dining hall in the beginning of 1931, during the Spring semester.
 
 {% include images/figure.html
   class="img-center"
@@ -49,7 +49,7 @@ The building was complete by the ending of 1930. The Dining Hall was put in a co
   image-path="building-floorplan.png"
 %}
 
-However, only a year later, contractors and staff were complaining of the University's attempt to save money, with temperature control issues, mostly related to the ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judical system until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s contstruction progress, as the building remained unstuccoed for much of its first year, creating "an eyesore" on campus. In 1933, minor renovations to food systems occured, and allowed the building to continue being used until 1957.
+However, only a year later, contractors and staff were complaining of the University's attempt to save money, with temperature control issues, mostly related to the ice box, fridge, and heating element issues. Contractors submitted complaints through the New Mexico Judicial System until the University acknowledged the issues. Additionally, George Williamson and Co were disappointed with the Edward Lembke and Co.'s construction progress, as the building remained unstuccoed for much of its first year, creating "an eyesore" on campus. In 1933, minor renovations to food systems occured, and allowed the building to continue being used until 1957.
 
 After the 1950 opening of Mesa Vista Hall, the Dining Hall became only the Girl's Dining Hall, and following the 1957 opening a girl's dormitory, the Dining Hall had become obsolote and became known as the Old Dining Hall. Plans were in development for what was going to happen to the Old Dining Hall, when the Modern Languages department requested the building be converted into their new office and language space.
 
