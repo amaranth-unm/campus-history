@@ -1,6 +1,6 @@
 ---
 # Change these five lines as soon as you copy this starter.
-#Jesus, Mary, St. Carlo Acutis, pray for me.  This has been the most harrowing assignment of my school career.  
+  
 
 # I am unable to delete the file named american-campus, the real one is american-campus-residency.  nothing i do works
 title: American Campus
