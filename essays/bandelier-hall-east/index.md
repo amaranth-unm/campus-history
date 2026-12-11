@@ -122,9 +122,9 @@ University of New Mexico Newsroom, “2018 UNM Holiday Ornament Hits Bookstore S
 
 UNM Department of Geography and Environmental Studies, “Bandelier Hall East Renovation” (2018). Renovation updates
 
-University of New Mexico, “UNM Building List by Campus, by Building Name.” Official building inventory
+University of New Mexico, “UNM Building List by Campus, by Building Name.” Official Building Inventory
 
-UNM Board of Regents, “Bandelier Hall East Interior Renovations” (May 2024). 2024 Board of Regents documentation
+UNM Board of Regents, “Bandelier Hall East Interior Renovations” (May 2024). 2024 Board of Regents Documentation
 
 University of New Mexico. Dept. of Facility Planning Records, 1889-Present, collection UNMA 028,Box 15. Center for Southwest Research, University Libraries, University of New Mexico.
 
