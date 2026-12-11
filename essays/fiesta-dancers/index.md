@@ -54,8 +54,8 @@ Use this section to show readers a document, not just a photograph. Scanned lett
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
+  caption="Here in this newspaper clipping, you notice how highly Jiemenez was spoken of. He was an artist others looked up to, and he inspired many with his creations. Source: The New Mexican 2006."
+  image-path="newspaper-clipping.jpg"
 %}
 
 Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
