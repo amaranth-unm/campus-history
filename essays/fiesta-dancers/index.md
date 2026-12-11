@@ -36,6 +36,11 @@ Luis Jimenez, born in 1940 in El Paso, Texas, was a famous Chicano artist who pu
 
 As mentioned previously, Jimenez created the Fiesta Jarabe as a tribute to the Southwestern working-class people. Fiesta dancing has an Afro-Peruvian origin, having been created out of a combined celebration of freedom from slavery. It signifies freedom, independence, individuality, and creativity. Through his creations, Jimenez showcased the discrimination often faced by his people while also representing them and cementing them alongside history. After the Fiesta Dancers were finished, some of the public found his art "ugly" or "inelegant" and criticized his choice of creations. However, he stuck by his works and emphasized the message of his work even more through the outcry of the public. 
 
+{% include typography/aside.html
+  class="center"
+  text="This sculpture deserves praise because of how resourcefully the artsist has refused all the easy and obsequious choices that normally make safe public art acceptable to everybody and challenging to no one. (The Albuquerque Tribune ,1996)"
+%}
+
 {% include images/figure.html
   class="img-center"
   width="100%"
@@ -56,6 +61,12 @@ As mentioned previously, Jimenez created the Fiesta Jarabe as a tribute to the S
 %}
 
 Rembered as the "Godfather of Chicano Art", this article details the many accomplishments and accolades of Jimenez's life. Starting from small beginnings and working his way into history, Jimenez created a new style of art that not only represented Jimenez's culture, but his livelihood and personality. He molded his way into history through his vivid and expressive sculptures that cemented himself into Chicano history as a pioneer. 
+
+{% include typography/aside.html
+  class="center"
+  text="He's the god-father of Chicano art, the one to be looked up to. (The New Mexican , 2006)"
+%}
+
 
 ## Why This History Matters
 
