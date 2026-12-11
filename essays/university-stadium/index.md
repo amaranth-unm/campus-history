@@ -36,8 +36,7 @@ The big stadium was built on a very tight budget and required some pretty clever
 {% include images/figure.html 
   class="img-center"
   width="100%"
-  caption=UNM Regent Dr. L. H. Wilkinson turning dirt with a shovel at the stadium groundbreaking, joined by Boosters Club President Ed Jory, Regents President Finlay MacGillivray, UNM President Tom L. Popejoy, and Athletic Director Pete McDavid. It shows the combined backing of university leadership, regents, and community boosters behind moving Lobo football off main campus. 
-  University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico.
+  caption="UNM Regent Dr. L. H. Wilkinson turning dirt with a shovel at the stadium groundbreaking, joined by Boosters Club President Ed Jory, Regents President Finlay MacGillivray, UNM President Tom L. Popejoy, and Athletic Director Pete McDavid. It shows the combined backing of university leadership, regents, and community boosters behind moving Lobo football off main campus. University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico."
   image-path="Wilkinson-groundbreaking.jpg"
 %}
 
