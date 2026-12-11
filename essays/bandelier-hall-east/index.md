@@ -98,7 +98,7 @@ In 1984, the Geography Department requested and was approved to move into Bandel
   width="100%"
   caption="Drawing 1 that the Geography Department submitted. This plan is the old floor plan of the dining hall. Center for Southwest Research, Facility Planning Archives 028, Box #15."
   image-path="bandelier-geographydesign2.png
-"
+"w
 %}
 
 {% include images/figure.html
@@ -113,7 +113,7 @@ Today, there is not much records detailing present day events. There have been n
 
 ## AI on Bandelier Hall
 
-When tasking AI with writing on Bandelier Hall, it had a multitude of errors in its writings, mostly forgetting about whole decades. It wrote nothing about what happened in the decades between 1940 and 2010, citing not enough sources to either find the evidence in, or not quality sources. AI said "The exact dates of several of these transitions are not established in the university's published historical summary." Additionally, AI will hyperfocus on one or two subjects online, and write nonstop about their purposes. Online, there is a source toward the 2018 UNM Ornament, which was Bandelier Hall East, in which AI wrote a paragraph on. Additionaly, AI also hyperfocused on the 2018 renovations that the building went through, citing ". On May 21, the department reported that asbestos treatment had begun in the basement," and "By July 19, the renovations were running behind schedule, although new air-conditioning systems were operating and ceiling installation was progressing." The specific dates show how hyper specific it was in its writing, and how focused it was on only what it could find to fill in requirements. It did however confirm its original existence as a dining hall, language department, and eventually geography. It wasnt able to pinpoint dates, but found in public record.
+When tasking AI with writing on Bandelier Hall, it had a multitude of errors in its writings, mostly forgetting about whole decades. It wrote nothing about what happened in the decades between 1940 and 2010, citing not enough sources to either find the evidence in, or not quality sources. AI said "The exact dates of several of these transitions are not established in the university's published historical summary." Additionally, AI will hyperfocus on one or two subjects online, and write nonstop about their purposes. Online, there is a source toward the 2018 UNM Ornament, which was Bandelier Hall East, in which AI wrote a paragraph on. Additionally, AI also hyperfocused on the 2018 renovations that the building went through, citing ". On May 21, the department reported that asbestos treatment had begun in the basement," and "By July 19, the renovations were running behind schedule, although new air-conditioning systems were operating and ceiling installation was progressing." The specific dates show how hyper specific it was in its writing, and how focused it was on only what it could find to fill in requirements. It did however confirm its original existence as a dining hall, language department, and eventually geography. It wasnt able to pinpoint dates, but found in public record.
 
 Overall, AI wrote well for the information it had, but the lack of digitalizing the archive led to issues surrounding the finished product, trying to fulfill requirements with guesses and filler words instead.
 
