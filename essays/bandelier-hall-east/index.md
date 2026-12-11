@@ -87,30 +87,18 @@ However, it was quickly understood by the growing department that the hall was t
 
 To differ the two Ortegas from each other, the University planners decided that if the hall was going to be named after another hall, it should at least be the one it is adjacent to, and renamed the hall to its current name; Bandelier Hall... East, after its adjacent neighbor, Bandelier Hall, in which after the renaming became Bandelier Hall West. The two Bandelier Halls are named after Swiss-born explorer and archeologist Adolph Bandelier, who immigrated to the Americas early as a child, and spent his life exploring the American Southwest, especially focusing in  from 1880 until his death in 1914.
 
-## Evidence
+## A Turn in Purpose
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
+In 1971, registration moved into Bandelier Hall East, allowing all students to register for classes in a central location, instead of its previous location of Johnson Center/Field. It was a welcome move, but only lasted about 10 years, before another department was looking for a new house.
 
-<!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
-     is over 1200px tall and swallows the screen, so center it and leave it near 55%.
-     Keep it centered, not floated. -->
+In 1984, the Geography Department requested and was approved to move into Bandelier Hall East, as the new Advisement building was soon to be completed, where registration would occur from afterwards. The Geography Department was the first to request and internal design change from its original bones as a dining hall, requesting two different designs for its upcoming offices, labs, and seminar rooms. The chosen design, drawing 2, became published, and was 
 
-     <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
-     image-path is just the filename: upload your images into this essay's folder,
-     next to index.md. -->
 
-{% include images/figure.html
-  class="img-center"
-  width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
-%}
+## AI on Bandelier Hall
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+When tasking AI with writing on Bandelier Hall, it had a multitude of errors in its writings, mostly forgetting about whole decades. It wrote nothing about what happened in the decades between 1940 and 2010, citing not enough sources to either find the evidence in, or not quality sources. AI said "The exact dates of several of these transitions are not established in the university's published historical summary." Additionally, AI will hyperfocus on one or two subjects online, and write nonstop about their purposes. Online, there is a source toward the 2018 UNM Ornament, which was Bandelier Hall East, in which AI wrote a paragraph on. Additionaly, AI also hyperfocused on the 2018 renovations that the building went through, citing ". On May 21, the department reported that asbestos treatment had begun in the basement," and "By July 19, the renovations were running behind schedule, although new air-conditioning systems were operating and ceiling installation was progressing." The specific dates show how hyper specific it was in its writing, and how focused it was on only what it could find to fill in requirements. It did however confirm its original existence as a dining hall, language department, and eventually geography. It wasnt able to pinpoint dates, but found in public record.
 
-## Why This History Matters
-
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
+Overall, AI wrote well for the information it had, but the lack of digitalizing the archive led to issues surrounding the finished product, trying to fulfill requirements with guesses and filler words instead.
 
 {% capture bibliography %}
 University of New Mexico Newsroom, “2018 UNM Holiday Ornament Hits Bookstore Shelves.” UNM Newsroom article
