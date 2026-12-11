@@ -57,9 +57,62 @@ Throughout the history of the American Campus partnership with UNM they have inc
 American Campus offers a unique service to universities, offering to invest in constructing private dormitories with more amenities, as a private option for students.  This is not only an isolated service, however, as the idea of privatization, and semi-privatization of public services is one of the most important debates in American politics, and the model that American Campus practices allows for an expansion of UNM residency, while simultaneously creating greater competition within the UNM residency system.  This also directly affects students, as their choice of residency while attending UNM, be it at home, in a traditional dorm, or in a private dorm, directly affects their entire college experience, and especially their wallets.  
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- UNM News Archives
+- Karen Wentworth, [ACC Offers Glimpse of New Freshman Residential Housing ](https://news.unm.edu/news/acc-offers-glimpse-of-new-freshman-residential-housing), UNM News, 2011.
+- Source one.
+{% endcapture %}
+
+{% include typography/bibliography.html
+  title="Bibliography"
+  content=bibliography
+%}
+{% capture bibliography %}
+- UNM News Archives
+- Karen Wentworth, [Students Snapping Up Spots in New Residence Halls ](https://www.unm.edu/features/2012/the-casas-del-Rio-project.html), UNM News, 2012.
+- Source two.
+{% endcapture %}
+
+{% include typography/bibliography.html
+  title="Bibliography"
+  content=bibliography
+%}
+
+{% capture bibliography %}
+- UNM News Archives
+- Karen Wentworth, [UNM Celebrates Grand Opening of New Student Housing Complex ](https://news.unm.edu/news/unm-celebrates-grand-opening-of-new-student-housing-complex), UNM News, 2012.
+- Source three.
+{% endcapture %}
+
+{% include typography/bibliography.html
+  title="Bibliography"
+  content=bibliography
+%}
+{% capture bibliography %}
+- UNM News Archives
+- Karen Wentworth, [Lobo Village on UNM's South Campus is now Leasing ](https://news.unm.edu/news/lobo-village-on-unm-e2-80-99s-south-campus-is-now-leasing), UNM News, 2010.
+- Source four.
+{% endcapture %}
+
+{% include typography/bibliography.html
+  title="Bibliography"
+  content=bibliography
+%}
+
+{% capture bibliography %}
+- UNM News Archives
+- Karen Wentworth, [LUNM Working with ACC on Strategic Housing Plan  ](https://news.unm.edu/news/unm-working-with-acc-on-strategic-housing-plan), UNM News, 2010.
+- Source five.
+{% endcapture %}
+
+{% include typography/bibliography.html
+  title="Bibliography"
+  content=bibliography
+%}
+
+{% capture bibliography %}
+- UNM News Archives
+- Carolyn Gonzales, [Lobo Village: Not Dad's Dorm  ](https://news.unm.edu/news/lobo-village-not-dad-e2-80-99s-dorm), UNM News, 2011.
+- Source six.
 {% endcapture %}
 
 {% include typography/bibliography.html
