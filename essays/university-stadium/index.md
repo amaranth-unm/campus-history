@@ -20,7 +20,13 @@ In the late 1950s, UNM had outgrown Zimmerman Field, which was the primary field
 
 This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
 
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
+
+{% include images/figure.html 
+  class="img-center"
+  width="100%"
+  caption="UNM Regent Dr. L. H. Wilkinson turning dirt with a shovel at the stadium groundbreaking, joined by Boosters Club President Ed Jory, Regents President Finlay MacGillivray, UNM President Tom L. Popejoy, and Athletic Director Pete McDavid. It shows the combined backing of university leadership, regents, and community boosters behind moving Lobo football off main campus. University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico."
+  image-path="Wilkinson-Groundbreaking.jpg.jpg"
+%}
 
 ## Stadium Construction
 
@@ -33,16 +39,18 @@ The big stadium was built on a very tight budget and required some pretty clever
      image-path is just the filename: upload your images into this essay's folder,
      next to index.md. -->
 
-{% include images/figure.html 
+{% include images/figure.html
   class="img-center"
-  width="100%"
-  caption="UNM Regent Dr. L. H. Wilkinson turning dirt with a shovel at the stadium groundbreaking, joined by Boosters Club President Ed Jory, Regents President Finlay MacGillivray, UNM President Tom L. Popejoy, and Athletic Director Pete McDavid. It shows the combined backing of university leadership, regents, and community boosters behind moving Lobo football off main campus. University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico."
-  image-path="Wilkinson-Groundbreaking.jpg.jpg"
+  width="55%"
+  caption="Aerial photograph from the 1960 dedication program showing the bisected oval earthwork bowl at the completion of Phase I of construction, with the dark line through the center marking the trench for the sprinkler system. It visually documents how UNM excavated and shaped the stadium bowl out of graded earth and embankments rather than building a costly elevated steel structure. Citation: University Stadium Dedication Souvenir Program: September 17, 1960, U.N.M. Lobos – Mexico U. (Albuquerque: UNM, 1960), call number GV416.A4 U55 1960 c.2, Center for Southwest Research (CSWR), Zimmerman Library, University of New Mexico."
+  image-path="Stadium-Construction.jpg.jpg"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
-## What Changed
+
+
+## Opening Night 
+University Stadium officially opened on the night of September 17th 1960, with an 8:00 p.m. kickoff between UNM, with their new head coach Bill Week, and the National University of Mexico Pumas (also referred to in the program as "Mexico U." and the Universidad Nacional Autónoma de México) under head coach Dr. Roberto “Tapatio” Mendez. The game was billed by the University as the beginning of a new era of U.S.-Mexican friendship. The souvenir dedication program included letters of congratulation from NM Governor John Burroughs, Albuquerque City Commission Chairman Maurice Sanchez, U.S. Ambassador to Mexico Robert C. Hill and White House Deputy Assistant Bryce N. Harlow. Pre-game festivities consisted of the Clovis High School Band performing and a joint AFROTC/NROTC flag raising ceremony with both countries' national anthems, followed by half time dedication addresses from Regents President Finlay MacGillivray, President Popejoy, Student Body President Frank McGuire, Mexican Ambassador Antonio Carrillo Flores, U.S. Consul Robert E. Cartwright and Governor Burroughs. On the field, UNM opened its new home with a 77-6 win.
 
 Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
 
@@ -53,28 +61,11 @@ This is a good place to connect your specific topic to a larger campus pattern: 
      Carousel captions are plain text: Markdown links will NOT work here, so write out
      the collection name and box number instead of linking. -->
 
-{% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
-%}
-
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
-%}
-
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
-
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
+{% include images/figure.html
+  class="img-center"
+  width="55%"
+  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
+  image-path="sample-primary-source.jpg"
 %}
 
 Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
