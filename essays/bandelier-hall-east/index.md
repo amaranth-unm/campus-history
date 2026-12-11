@@ -1,5 +1,5 @@
 ---
-title: Bandelier Hall - East
+title: Bandelier Hall East
 author: Caleb J. Brock
 category: Academic Building               
 header-image: bandelier-hall-1960s.jpg   
