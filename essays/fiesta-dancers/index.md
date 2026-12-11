@@ -38,7 +38,7 @@ As mentioned previously, Jimenez created the Fiesta Jarabe as a tribute to the S
 
 {% include typography/aside.html
   class="center"
-  text="This sculpture deserves praise because of how resourcefully the artsist has refused all the easy and obsequious choices that normally make safe public art acceptable to everybody and challenging to no one. (The Albuquerque Tribune ,1996)"
+  text="This sculpture deserves praise because of how resourcefully the artsist has refused all the easy and obsequious choices that normally make safe public art acceptable to everybody and challenging to no one. (The Albuquerque Tribune , 1996)"
 %}
 
 {% include images/figure.html
