@@ -9,7 +9,7 @@ header-caption: Casas Del Rio,Pecos building
 
 # Fill these in later, once your research is under way.
 card-description: American Campus is a company which provides alternatives to traditional dorms, namely Lobo Village and Casas Del Rio, which are both more similar to apartments than to traditional dorms
-start:                                   # the year your story begins, shown on the map
+start: 2010                                   # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
