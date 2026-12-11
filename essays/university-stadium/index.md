@@ -8,11 +8,12 @@ header-caption: Collection ZIM CSWR UNM Archives UNMA 028 Box 14  Number acc 028
 
 # Fill these in later, once your research is under way.
 card-description: Built on a cost-saving dirt-berm design and constructed in September 1960 as a cross-border matchup against the National University of Mexico, UNM’s University Stadium soon became a topic of debate over institutional priorities when proposals for a $7 million expansion clashed with a projected state budget shortfall in 1985.  From early foreign relations to fierce public debate, this Stadium shows how university expansion can spark struggles over public funding, athletics, and the academic mission in New Mexico.
-start:1958                                   # the year your story begins, shown on the map
+start: 1958                                   # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
 --- 
+
 In the late 1950s, UNM had outgrown Zimmerman Field, which was the primary field for home games at the time. The crowds that came to see the nationally ranked Lobo Football teams were a clear indicator that a larger stadium was needed. At the same time, the UNM administration was considering that the field would serve better as land for future classrooms as the University grew. The solution to both of these problems was a land swap with the Albuquerque Public Schools (APS). UNM was able to obtain land 10 blocks southeast of campus, which would provide plenty of room for parking and traffic access. 
 
 
