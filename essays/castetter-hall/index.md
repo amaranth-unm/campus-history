@@ -1,6 +1,6 @@
 ---
 # Change these five lines as soon as you copy this starter.
-title: Castetter Hall 
+title: Castetter Hall
 author: America Gandarilla-Quian
 category: Academic Building               # change to a category from the student guide
 header-image: castetter-hall-21.jpg   # the filename of your own image
