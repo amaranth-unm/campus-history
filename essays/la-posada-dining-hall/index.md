@@ -19,19 +19,13 @@ The La Posada Dining Hall has stood proudly at the northeastern residential sect
 
 ## Origins: La Posada's Construction
 
-La Posada emerged from a major period of campus development during the 1960s. By 1966, the New Mexico Board of Educational Finance approved funding for several significant construction projects. These included the Laguna and DeVargas residence halls along with La Posada dining hall. The architectural team included Ernest J. Kump and William W. Ellison serving as the project's architect. The original concept and feeling for the project was to encourage a sense of community among students rather than simply providing conventional dormitory accommodations. This explains the emphasis placed on the connected courtyard between both dorms and La Posada. That can be attributed to the landscape architects Garrett Eckbo, Dean, Austin & Williams who contributed to the surrounding landscape design. La Posada was completed by September 8th, 1969. 
+La Posada emerged from a major period of campus development during the 1960s. By 1966, the New Mexico Board of Educational Finance approved funding for several significant construction projects. These included the Laguna and DeVargas residence halls along with La Posada dining hall. The architectural team included Ernest J. Kump and Associates, with William W. Ellison serving as the project's architect. The original concept and feeling for the project was to encourage a sense of community among students rather than simply providing conventional dormitory accommodations. This explains the emphasis placed on the connected courtyard between both dorms and La Posada. That can be attributed to the landscape architects Garrett Eckbo, Dean, Austin & Williams who contributed to the surrounding landscape design. La Posada was completed by September 8th, 1969. 
 
 
 
 ## Changes: The First Renovation
 
-La Posada's architectural development involved some important decisions during its planning. A student-produced history published by UNM's Amaranth Digital Humanities Studio identifies Sherman Smith, the university's recently appointed administrative vice president, as responsible for revising the original plans. Smith increased the building's maximum capacity to 1,525 people by enclosing the central patio, which had originally been intended as an open-air space. This decision substantially changed the building's interior arrangement and its relationship to the surrounding courtyard.
-
-The construction was undertaken by Lembke Construction Company. Photographs preserved in UNM's archival collections document the project underway on September 13, 1968, and again on October 23, 1968.
-
-La Posada also received professional recognition. In 1973, Ernest J. Kump, William W. Ellison, and others associated with the residential complex received an award from the Society of Architects for their contribution to the built environment. A contemporary architectural publication, New Mexico Architecture (July–August 1973), described La Posada as a commons serving the residence halls and highlighted its distinctive glass-enclosed dining room and patio.
-
-Over subsequent decades, the building remained an important part of the residential campus. Its role extended beyond providing meals: it offered students a shared place to socialize, study, and interact with fellow residents. Photographs from the 1970s and 1980s, reproduced in the UNM Campus Histories project, document changes to its courtyard and surrounding spaces.
+1976-1979 were big years for La Posada, as it was the first round of renovations for the building. The changes made was an entire kitchen remodeling. The remodeling was headed by engineer Claude L. Lyon under the Lyon Engineering Co. The focus of these changes were not on design but instead functionality, with changes being made to the ventilation systems, sprinkler systems, pipage, and electricity. This renovation had many delays due to the contractors, J&R Restaurant Equipment, having multiple equipment and material shortages. These issues resulted in cost reduations and changes as well as delays. Though the process was pretty messy, the renovations were eventually completely by late 1979.
 
 ## La Posada's Final Look
 
