@@ -28,7 +28,7 @@ Any ensemble (marching band especially) can be an incredible financial burden wi
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Original Albuquerque Journal Article describing the UNM Band with new uniforms: 'University Band Has New Uniforms'; Gives a Downtown Concert, Albuquerque Morning Journal (Albuquerque, NM), October 10, 1915, 7, NewspaperArchive."
+  caption="Original Albuquerque Journal Article describing the UNM Band with new uniforms. ('University Band Has New Uniforms'; Gives a Downtown Concert, Albuquerque Morning Journal (Albuquerque, NM), October 10, 1915, 7, NewspaperArchive.)"
   image-path="Albuqurque_Journal_Band_Uniform.jpg"
  %}
 
@@ -61,7 +61,7 @@ Then, in 1925, Professor Grace Thompson took over the band, which was the first 
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption= "A photo of Mrs. Thompsons Band, The caption saying 'Mr.' is most likely a typo as no Mr. Thompson has ever worked in the music department at UNM, and her husbands last name was Edmister. (The Mirage, 1928, p. 127)
+  caption= "A photo of Mrs. Thompsons Band, The caption saying 'Mr.' is most likely a typo as no Mr. Thompson has ever worked in the music department at UNM, and her husbands last name was Edmister. (The Mirage, 1928, p. 127)."
   image-path="Grace_Thompsons_Band.png"
  %}
 
