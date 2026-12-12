@@ -28,9 +28,9 @@ Any ensemble (marching band especially) can be an incredible financial burden wi
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Original Albuquerque Journal Article describing the UNM Band with new uniforms: "University Band Has New Uniforms; Gives a Downtown Concert," Albuquerque Morning Journal (Albuquerque, NM), October 10, 1915, 7, NewspaperArchive."
+  caption='Original Albuquerque Journal Article describing the UNM Band with new uniforms: "University Band Has New Uniforms"; Gives a Downtown Concert, Albuquerque Morning Journal (Albuquerque, NM), October 10, 1915, 7, NewspaperArchive.'
   image-path="Albuqurque_Journal_Band_Uniforms.jpg.jpg"
-%}
+ %}
 
 The band then went on to perform at many UNM football games, an example of which being the band performing at a football game against the United States Indian school “The Varsity band was on the Job!” (U.N.M Weekly, 1915). This continued until 1917, when a major world event will affect the band and the university as a whole.
 
