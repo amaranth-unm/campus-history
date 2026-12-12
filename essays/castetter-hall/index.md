@@ -32,8 +32,7 @@ During the early 20th century, the department expanded its faculty and academic 
 
 The UNM Department of Biology's historical records trace this academic evolution. Although these chronicles prioritize departmental development over architectural details, they provide vital context for the growing necessity of a dedicated biological sciences facility.
 
-<!-- Pullquote. Keep at least two sentences of body text between a heading and a pullquote.
-     class can be left, right, or center. -->
+
 
 {% include typography/aside.html
   class="right"
