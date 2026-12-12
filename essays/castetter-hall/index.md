@@ -26,7 +26,11 @@ Keep this lead paragraph first, before any heading or component. Open with a sce
 
 ## UNM's Early Biology Years
 
-Use this section to set up the historical problem your essay investigates. What seems obvious about your topic today? What does the archive reveal that complicates that first impression?
+Castetter Hall’s foundations were established long before its construction. Beginning in 1892, the University of New Mexico introduced biological coursework in physiology, botany, and zoology, creating the cornerstone for the university's scientific studies.
+
+During the early 20th century, the department expanded its faculty and academic programs. Key achievements included awarding an initial master's degree in 1928 and a first doctorate in 1952, reflecting UNM's transition toward sophisticated research and intensive scientific exploration.
+
+The UNM Department of Biology's historical records trace this academic evolution. Although these chronicles prioritize departmental development over architectural details, they provide vital context for the growing necessity of a dedicated biological sciences facility.
 
 <!-- Pullquote. Keep at least two sentences of body text between a heading and a pullquote.
      class can be left, right, or center. -->
