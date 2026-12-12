@@ -56,7 +56,6 @@ An expansion of the building was planned during the later years in the 60’s. J
   caption="Clark Hall document discussing the proposed addition of a new chemistry building. Source: Center for Southwest Research."
 %}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
 
 ## Interior and Exterior Design: 
 
