@@ -88,38 +88,17 @@ Records emphasize the significant impact of both men. By naming building section
 <!-- Before/after slider. Both images must be roughly the same shape, because the slider
      is sized from the first image and crops the second one to match. -->
 
-{% include images/juxtapose.html
-  image1="sample-archive-photo.jpg"
-  image2="sample-second-photo.jpg"
-  caption="Replace this with a caption that explains what readers should notice in the comparison, and cite both images."
-%}
+
 
 <!-- Carousel: three or more images that belong together but do not each need a paragraph.
      Captions are plain text here: Markdown links will NOT render, so spell out the source. -->
 
-{% assign carousel_images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
-%}
 
-{% assign carousel_headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
-%}
 
-{% assign carousel_captions =
-"Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Explain what this slide adds to the story. Collection name, box number.|
-Replace this caption. Plain text only, so write the source out instead of linking. Collection name, box number." | split: '|'
-%}
 
-{% include images/carousel.html
-  images=carousel_images
-  headers=carousel_headers
-  captions=carousel_captions
-%}
+
+
+
 
 ## ScrollStory Components
 
