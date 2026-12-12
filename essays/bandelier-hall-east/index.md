@@ -84,6 +84,11 @@ Some of the options of languages that students could listen in the lab. Center f
 
 However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, resulting in a request for a larger building by 1964. A request was sent to the University Architect of a new two-story addition to Joaquin Ortega Hall by the Language department so that it may continue operations in the hall there for 15 more years. It was rejected, the University instead opting to build a new, larger building on the East side of nearby Mitchell Hall. Thus, once the new Ortega Hall was completed in 1971, the old Joaquin Ortega Hall was once again left with no purpose, and a shared name.
 
+{% include typography/aside.html
+  class="center"
+  text="Office space in Ortega Hall is already insufficient to accommodate satisfactorily, much less comfortably, the present staff. (Raymond R. MacCurdy, Proposed Addition to Ortega Hall, 1964.)"
+%}
+
 The University planners decided that if this hall was going to share its name with another hall, it should at least be the one it is adjacent to, and renamed the hall to its current name, Bandelier Hall... East, after its adjacent neighbor, Bandelier Hall, which then was renamed Bandelier Hall West.
 
 ## A Turn in Purpose
