@@ -56,7 +56,7 @@ An expansion of the building was planned during the later years in the 60’s. J
 %}
 ![Historic Clark Hall Construction Planning Image](Clark-hall-construction-planning.jpeg) 
 
-  caption="Clark Hall Construction planning image showcasing the drawn out design of the building."
+  *An image of the overall planning for the construction of Clark Hall. Source:[Center for Southwest Research]* 
 
 
 ## Interior and Exterior Design: 
