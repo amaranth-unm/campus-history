@@ -45,33 +45,7 @@ Construction began in May 2017, following the dining hall's closure on May 13. T
 
 La Posada reopened following the summer renovation. On August 30, 2017, UNM held an official reopening celebration, the #EatLikeALobo Block Party. University President Abdallah, Associate Vice President Chris Vallejos, and Chartwells regional vice president Nadeem Zafar participated in the event, which included a ceremonial ribbon cutting.
 
-## How This Represents Us Today
 
-The 2017 renovation represented an effort to preserve La Posada's original purpose while adapting it to contemporary student needs. At the time of reopening, Chartwells Resident District Manager Paul Wilson-Scott reported that the facility served between 3,000 and 5,000 meals daily, amounting to more than one million meals during an academic year.
-
-Today, La Posada remains UNM's principal residential dining facility. Its food offerings have evolved to include New Mexican cuisine, made-to-order meals, vegetarian options, and accommodations for common food allergies. The university continues to describe it as a central dining destination for the campus community.
-
-More than half a century after its construction, La Posada retains the central idea behind its original design: a shared space where students living on campus can eat, meet, study, and develop a sense of community. Its history is therefore closely connected to the development of UNM's residential campus and the university's changing understanding of student life.
-
-## Sources and further reading
-
-The following sources provide the historical basis for this account. I have distinguished archival and institutional records from retrospective student research.
-
-1. Aaron Padilla, "La Posada Dining Hall," UNM Campus Histories, Amaranth Digital Humanities Studio. Particularly useful for the planning history, Sherman Smith's design changes, Lembke Construction Company, archival photographs, and the 1973 architectural award. It includes a bibliography pointing to university archival collections. [Read the essay](<https://amaranth.unm.edu/campus-history/essays/la-posada/?utm_source=chatgpt.com>).
-
-2. New Mexico Historic Preservation Division, Historic Cultural Properties Inventory, La Posada Dining Hall, Building #77. Surveyed March 8, 2006, as part of the Getty Campus Heritage Survey. Documents the September 8, 1969 construction date, architects, architectural style, and relationship to Laguna and DeVargas halls. [Read the inventory](<https://citeseerx.ist.psu.edu/document?doi=72a4f4911de2712d5e30834f98a5407d47ca0bcd&repid=rep1&type=pdf&utm_source=chatgpt.com>).
-
-3. University of New Mexico Board of Regents, November 15, 2016 meeting minutes, pp. 3–4. Primary institutional documentation of the $2.8 million renovation approval, funding sources, project schedule, and proposed improvements. [Read the meeting minutes (PDF)](<https://regents.unm.edu/meetings/minutes/2016/bor-minutes-2016-11-15.pdf?utm_source=chatgpt.com>).
-
-4. Shar Spalding, "La Posada open 24 hours a day for student convenience," UNM Newsroom, September 12, 2016. Documents the transition to 24-hour service, student and parent feedback, and comments from Timothy Backes and student residents. [Read the article](<https://news.unm.edu/news/la-posada-open-24-hours-a-day-for-student-convenience?utm_source=chatgpt.com>).
-
-5. Rachel Stone, "La Posada opens its doors after summer renovation," UNM Newsroom, August 28, 2017. Documents the renovated building, new dining stations, and comments from Tim Backes and Chartwells manager Paul Wilson-Scott. [Read the article](<https://news.unm.edu/news/la-posada-opens-its-doors-after-summer-renovation?utm_source=chatgpt.com>).
-
-6. New Mexico Architecture, July–August 1973. Contemporary architectural coverage of the DeVargas–Laguna residential complex, including La Posada's original function and architectural arrangement. [Consult the digitized publication](<https://www.usmodernist.org/AIANM/AIANM-1973-07-08.pdf?utm_source=chatgpt.com>).
-
-Additional archival reference: Van Dorn Hooker, Melissa Howard, and V. B. Price, Only in New Mexico: An Architectural History of the University of New Mexico: The First Century, 1889–1989 (University of New Mexico Press, 2000). This is particularly relevant for understanding La Posada within the larger architectural history of the university.
-
-Research note: The most useful sources for establishing specific dates and institutional decisions are the Historic Cultural Properties Inventory and Board of Regents minutes. The Amaranth essay adds valuable architectural context and identifies archival photographs and records, although it is a student-produced retrospective rather than a formal institutional history. The UNM Newsroom articles provide contemporary documentation of the 2015–2017 changes.
 
 
 
