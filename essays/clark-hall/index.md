@@ -80,7 +80,8 @@ An expansion of the building was planned during the later years in the 60’s. J
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
+  ![Document of Clark Hall](Clark-hall-document.jpeg)
+  caption="Clark Hall document that discusses that proposes the addition of a new chemistry building"
   image-path="sample-primary-source.jpg"
 %}
 
