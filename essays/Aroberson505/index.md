@@ -9,7 +9,7 @@ header-caption: New Mexico's Digital Collection
 card-description: Mitchell Hall stands as one of the institution’s oldest, most heavily utilized general-education classroom facilities. Over its seventy-five-year existence, the building has served as a rite of passage for generations of undergraduate students navigating core academic prerequisites.
 start:                                   # the year your story begins, shown on the map
 
-# Leave this line as it is.
+# Leave this line as it is.\
 layout: essay
 ---
 
@@ -39,17 +39,17 @@ To salvage the historic building, UNM launched a sweeping modernization project 
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption="Mitchell Hall Under Construction in 1951. Picture shows the development of MH as construction workers on scaffolds working to build the new facility.": [Center for Southwest Research](https://econtent.unm.edu/), ZIM CSWR UNM Archives UNMA 028 Box 62."
+  Mitchell Hall Under Construction.jpg"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
+UNM President Tom L. Popejoy officially named the new facility after Dr. Lynn B. Mitchell, a longtime classics professor and dean who had shaped the university since joining the faculty in 1912.
 
 ## What Changed
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+Since the 1950s, UNM’s Mitchell Hall has transformed from a rigid, old-school lecture building into a modern, eco-friendly learning space. Back in the 1950s, it had concrete floors, slate chalkboards, dark rooms with pull-down shades for film projectors, and swamp coolers instead of real air conditioning.
 
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+Over the decades, heavy daily use left the building dark, cramped, and outdated. During its major 2009 renovation, UNM preserved the historic Pueblo-style architecture outside while completely updating the inside. Adding smart technology, better climate control, and improved physical access transformed it from a basic post-war lecture hall into a modern, inclusive space for today’s students.
 
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
@@ -57,9 +57,9 @@ This is a good place to connect your specific topic to a larger campus pattern: 
      the collection name and box number instead of linking. -->
 
 {% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
+"Mitchell Hall forsythia in snow.jpg,
+Mitchell Hall Rear alley.jpg,
+Mitchell Hall southeast corner.jpg" | split: ','
 %}
 
 {% assign headers =
