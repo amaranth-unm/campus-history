@@ -61,7 +61,7 @@ FBT Architects' historical records indicate that the initial 1952 construction r
   class="img-center"
   width="100%"
   caption="Replace this caption. Explain why the image matters, then cite it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  image-path="castetter-hall-construction-21.jpg"
 %}
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
