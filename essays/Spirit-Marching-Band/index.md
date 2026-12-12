@@ -28,7 +28,7 @@ Any ensemble (marching band especially) can be an incredible financial burden wi
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption='Original Albuquerque Journal Article describing the UNM Band with new uniforms: "University Band Has New Uniforms"; Gives a Downtown Concert, Albuquerque Morning Journal (Albuquerque, NM), October 10, 1915, 7, NewspaperArchive.'
+  caption="Original Albuquerque Journal Article describing the UNM Band with new uniforms: 'University Band Has New Uniforms'; Gives a Downtown Concert, Albuquerque Morning Journal (Albuquerque, NM), October 10, 1915, 7, NewspaperArchive."
   image-path="Albuqurque_Journal_Band_Uniform.jpg"
  %}
 
@@ -43,7 +43,7 @@ That was, until 1919, when the band was reorganized by Professor John Lukken
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption='The band gets reorganized after a period of no band being present at the university: "Band to be Reorganized,"'
+  caption= "The band gets reorganized after a period of no band being present at the university: 'Band to be Reorganized,'"
   image-path="BANDREORGANIZED.jpg"
  %}
 
