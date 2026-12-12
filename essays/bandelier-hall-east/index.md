@@ -4,7 +4,6 @@ author: Caleb J. Brock
 category: Academic Building               
 header-image: bandelier-hall-1960s.jpg   
 header-caption: Photograph by University of New Mexico Digital Collections, Center for Southwest Research, est. 1960s.
-# Fill these in later, once your research is under way.
 card-description: From Dining Hall, to Language Department, to Geography Department, this multi-role building has undergone multiple changes since it opened to students in 1930. 
 start: 1929                                   
 
