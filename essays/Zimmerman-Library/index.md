@@ -41,13 +41,13 @@ Let's first talk about how the Zimmerman Library came to be. The first “librar
 
 
 {% assign images =
-Screenshot 2026-12-11 at 4.50.08 PM,
-Screenshot 2026-12-11 at 4.50.30 PM,
-Screenshot 2026-12-11 at 4.51.01 PM
+zimmerman-library-one.jpeg,
+zimmerman-library-two.jpeg,
+zimmerman-library-three.jpeg
 %}
 
 {% assign headers =
-First "Library",
+First Library,
 First stand-alone library,
 Zimmerman Library!
 %}
