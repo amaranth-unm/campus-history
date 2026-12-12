@@ -64,35 +64,18 @@ FBT Architects' historical records indicate that the initial 1952 construction r
   image-path="castetter-hall-construction-21.jpg"
 %}
 
-<!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
-     renders over 1200px tall. Center it near 55%. Keep it centered, never floated. -->
 
-{% include images/figure.html
-  class="img-center"
-  width="55%"
-  caption="Replace this caption. Tall documents like ledgers, letters, and clippings belong at about 55%, centered."
-  image-path="sample-primary-source.jpg"
-%}
 
-<!-- Image grid: two or three images that should be read together as one evidence set.
-     Use images of the same shape. Matched portrait scans work best. Do not mix a wide
-     photo and a tall document in the same grid; stack those at 100% instead. -->
 
-{% assign evidence_images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg" | split: ','
-%}
 
-{% assign evidence_captions =
-"Replace this with a caption for the first image, including source information.|
-Replace this with a caption for the second image. Grid captions accept [Markdown links](https://econtent.unm.edu/)." | split: '|'
-%}
 
-{% include images/image-grid.html
-  images=evidence_images
-  captions=evidence_captions
-  columns=2
-%}
+
+
+
+
+
+
+
 
 ## Edward Castetter and Loren Potter's Legacy
 
