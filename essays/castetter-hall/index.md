@@ -120,52 +120,7 @@ Although FBT Architects' project summary clarifies the reasoning for these archi
   image-path="Castetter-Hall.jpg"
 %}
 
-Back in the normal text column. Explain what the reader just saw and why you gave it a whole screen.
 
-The next component is different: it holds one background image while several screens of text scroll over it, and the image **switches** partway through. It opens a container that stays open until you close it, so the closing include is required.
-
-<!-- SCROLLY BOX WITH IMAGE SWITCHING
-     bg-multi-long opens a container that MUST be closed with bg-multi-long-close.
-     Everything between them scrolls over the background image.
-     pre-box-space here is a bare number (no units), unlike bg.html above. -->
-
-{% include scrollybox/bg-multi-long.html
-  bg-id="bg1"
-  image-url="sample-archive-photo.jpg"
-  pre-box-space="0"
-  font-size="150%"
-  line-height="120%"
-%}
-
-Replace this with the text that should scroll over the first background image. Write in short paragraphs. Text set at this size fills the screen quickly, so a few sentences go a long way.
-
-This is the place for narrative momentum rather than dense citation. Save the box numbers for your captions and bibliography.
-
-{% include scrollybox/bg-switch.html
-  bg-id="bg1"
-  switch-id="switch1"
-  image-url="sample-second-photo.jpg"
-%}
-
-Replace this with the text that should scroll over the second image. The switch happens where the include sits, so put it at the moment your story actually turns.
-
-Add another `bg-switch` include for a third image if your story needs one. Give each switch a unique `switch-id` and keep the same `bg-id`.
-
-{% include scrollybox/bg-multi-long-close.html %}
-
-Back in the normal text column again. If your page suddenly looks broken from this point down, you almost certainly deleted or lost the `bg-multi-long-close` include above.
-
-<!-- Jumbotron: a full-bleed banner image with optional text over it.
-     Pass height WITH units. -->
-
-{% include images/jumbotron.html
-  height="55vh"
-  image-path="sample-second-photo.jpg"
-  box-align="left"
-  title="Replace this title"
-  text="Replace this with a sentence that belongs over a full-width banner, or delete both title and text for a plain banner image."
-  caption="Replace this with a source note for the banner image."
-%}
 
 ## Why This History Matters
 
