@@ -11,7 +11,7 @@ card-description: The history of Castetter Hall mirrors both biological educatio
 start: 1952                                  # the year your story begins, shown on the map
 
 # Optional. Delete any line you do not use.
-header-title: A Different Title         # shown over the header image instead of title
+header-title: Castetter Hall        # shown over the header image instead of title
 header-subtitle: A short phrase          # shown under that title
 header-position: center center           # which part of the header image stays in view
 popup-teaser: One sentence for the map and homepage   # used there instead of card-description
