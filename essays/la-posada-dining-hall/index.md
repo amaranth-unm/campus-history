@@ -34,6 +34,31 @@ La Posada emerged from a major period of campus development during the 1960s. By
 
 This renovation had many delays due to the contractors, J&R Restaurant Equipment, having multiple equipment and material shortages. These issues resulted in cost reduations. Another setback occured when an inspection of the fire extinguisher system was conducted on July 28, 1978. Many discrepancies were discovered during the inspection including issues with cabling, piping, and electricity. Finally, there was an issue over lack of payment to a certain company who did the Fixtures and Furniture, Molito Inc. Though the process was messy, with lots of complications throughout the process, the renovations were eventually completed by late 1979.
 
+
+{% assign carousel_images =
+"La-Posada-Rennovation-1.jpg,
+La-Posada-Rennovation-2.jpg,
+La-Posada-Rennovation-3.jpg" | split: ','
+%}
+
+{% assign carousel_headers =
+"Replace with a short slide title,
+Replace with a short slide title,
+Replace with a short slide title" | split: ','
+%}
+
+{% assign carousel_captions =
+"Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
+Replace this caption. Explain what this slide adds to the story. Collection name, box number.|
+Replace this caption. Plain text only, so write the source out instead of linking. Collection name, box number." | split: '|'
+%}
+
+{% include images/carousel.html
+  images=carousel_images
+  headers=carousel_headers
+  captions=carousel_captions
+%}
+
 ## La Posada's Final Look
 
 The biggest changes to La Posada throughout it's history come from 2015, where the dining hall began offering 24-hour service. Timothy Backes, then associate director of Business Operations, explained that the original idea was to give students somewhere to go at night. The extended hours also supported students with demanding class schedules and extracurricular commitments. This change resulted in another huge renovation for the building.
