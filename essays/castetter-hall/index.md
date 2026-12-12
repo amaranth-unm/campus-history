@@ -45,7 +45,7 @@ When you are quoting a historical source at more length, use a Markdown blockquo
 
 > Replace this with a quotation from a document, letter, newspaper, or oral history that is worth reading in full. Blockquotes work best when the language itself is the evidence.[^quotesource]
 
-## Archival Evidence
+## Construction of Castetter Hall 1952
 
 Use this section to show readers the evidence behind your interpretation. Explain what you found, where you found it, and how it changed what you thought you knew.
 
