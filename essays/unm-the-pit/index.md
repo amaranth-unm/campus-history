@@ -45,19 +45,16 @@ In the spring of 1965, UNM started looking into building a new basketball arena.
 
 {% assign images =
 "arena-floor-plan.jpg,
-university-arena-blueprint.jpg,
 construction-of-pit.jpg" | split: ','
 %}
 
 {% assign headers =
 "Arena Floor Plan,
-Architectural and Mechanical Blueprint,
 Construction of The Pit" | split: ','
 %}
 
 {% assign captions =
 "This floor plan shows how the University Arena was originally planned. Source: Center for Southwest Research, Facility Planning, Accession #028, Box 5.|
-This blueprint shows the architectural and mechanical planning for University Arena. Source: Center for Southwest Research, Facility Planning, Accession #028, Box 5.|
 This photograph shows the construction of University Arena. Source: Center for Southwest Research, Facility Planning, Accession #028, Box 5." | split: '|'
 %}
 
