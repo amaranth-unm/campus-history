@@ -64,6 +64,8 @@ The design of the building was taken to have a more modern approach as recommend
 
 Since heavy construction and a process that involved getting a new science building on campus, Clark Hall serves as one of the prime academic buildings for various different science classes and pursuits. It remains and serves as a spacious academic building, opened to all students on campus interested in STEM related subjects, or getting together for collaboration and studies. 
 
+![Historic Classroom Image of Clark Hall](Clark-hall-classroom.jpeg) 
+
 {% capture bibliography %}
 - UNM College of Arts and Sciences. "The College of Arts and Sciences: A Centennial History: 1889-1990." (1990). https://digitalrepository.unm.edu/archives_documents/10 
 - Dorn Hooker, Van, and Melissa Howard. Only in New Mexico: An Architectural History of the University of New Mexico : The First Century, 1889-1989. University of New Mexico Press, 2000.  
