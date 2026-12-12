@@ -56,6 +56,7 @@ This is the second upgrade to the library in 1926. Also came from (Vescio & Univ
 As we can see this is the Zimmerman Library we all know and love. From (Vescio & University of New Mexico, 2025)| 
 | split: ',' %}
 
+{% include images/carousel.html images=images headers=headers captions=captions %}
 
 
 
