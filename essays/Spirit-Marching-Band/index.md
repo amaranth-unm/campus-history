@@ -25,7 +25,12 @@ The most important ensemble he created and the first permanent one, however, was
 
 Any ensemble (marching band especially) can be an incredible financial burden with high instrument and uniform prices. Thankfully, when he started the band Seder had found a way to raise money “As yet no way has been seen to purchase uniforms for our men. Here is a chance for large hearted men to financially contribute towards the spirit of the college. Perhaps a number of popular subscriptions would cover this, so that our fellows can make as good an appearance as they do in the quality of their music.” ("Band Men Organize"). At the football game and the State fair appearance shortly after the Band was seen in uniforms, meaning they successfully raised the funds to purchase them.
 
-[picture of the abq journal article] 
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Original Albuquerque Journal Article describing the UNM Band with new uniforms: "University Band Has New Uniforms; Gives a Downtown Concert," Albuquerque Morning Journal (Albuquerque, NM), October 10, 1915, 7, NewspaperArchive."
+  image-path="Albuqurque_Journal_Band_Uniforms.jpg.jpg"
+%}
 
 The band then went on to perform at many UNM football games, an example of which being the band performing at a football game against the United States Indian school “The Varsity band was on the Job!” (U.N.M Weekly, 1915). This continued until 1917, when a major world event will affect the band and the university as a whole.
 
