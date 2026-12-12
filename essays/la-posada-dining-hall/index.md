@@ -83,9 +83,11 @@ Because of this building's long history, La Posada is more than a simple dining 
 
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- Vigil & Associates Architectural group, P.C. [La Posada Dining Hall] (https://www.va-architects.com/projects-highered/la-posada-dining-hall), 2018
+- Rachel Stone [La Posada opens its doors after summer renovation] (https://news.unm.edu/news/la-posada-opens-its-doors-after-summer-renovation?utm_source=chatgpt.com), UNM News, August 28, 2017
+- Shar Spalding [La Posada open 24 hours a day for student convenience] (https://news.unm.edu/news/la-posada-open-24-hours-a-day-for-student-convenience), UNM News, September 12, 2016
+-Center for Southwest Research, Dormitory- Dining Hall- La Posada, box 34, Dormitory- Dining Hall- La Posada- Food Service Equipment- General Correspondence #77
+-Center for Southwest Research, Dormitory- Dining Hall- La Posada, box 34, Dormitory- Dining Hall- La Posada- Food Stores Alterations- General Correspondence
 {% endcapture %}
 
 {% include typography/bibliography.html
