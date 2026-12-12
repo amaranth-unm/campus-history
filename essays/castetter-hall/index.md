@@ -145,9 +145,10 @@ Safeguarding the legacy of Castetter Hall requires recognizing its physical chan
 
 
 {% capture bibliography %}
-- Replace this with a book, article, archival collection, or digital source. Include enough detail that someone else could find it.
-- Replace this with another source.
-- Replace this with another source.
+- FBT Architects. “UNM Castetter Hall Biology.” Accessed December 11, 2026. https://fbtarch.com/places/higher-education/unm-castetter-hall-biology/
+- University of New Mexico, Department of Biology. “The History of the UNM Department of Biology.” Accessed December 11, 2026. https://biology.unm.edu/about/department-history.html
+- University of New Mexico. “University Archives & Historical Records.” UNM Digital Repository. Accessed December 11, 2026. https://digitalrepository.unm.edu/archives/
+University of New Mexico. “Center for Southwest Research and Special Collections.” University Libraries. Accessed December 11, 2026. https://library.unm.edu/cswr/index.php
 {% endcapture %}
 
 {% include typography/bibliography.html
