@@ -29,8 +29,8 @@ The Zimmerman Library was built in 1938 and designed by architect John Gaw Meem,
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption= This image shows people studying in the old Zimmerman Library showing the big wood beams on the ceiling and the library before renovation[Mirage 1964]"
+  image-path="zimmerman-library.jpg"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
