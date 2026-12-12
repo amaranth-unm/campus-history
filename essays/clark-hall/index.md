@@ -47,13 +47,8 @@ An expansion of the building was planned during the later years in the 60’s. J
 
 ![Historic Clark Hall Construction Image](Clark-hall-construction.jpeg) 
 
-{% include images/figure.html
-  class="img-center"
-  width="100%"
-  caption="Clark Hall Construction image showcasing construction workers building Clark Hall: [Center for Southwest Research]"
-%}
- 
-%}
+*An image of construction workers working on the structure of the building for Clark Hall. Source:[Center for Southwest Research]* 
+
 ![Historic Clark Hall Construction Planning Image](Clark-hall-construction-planning.jpeg) 
 
   *An image of the overall planning for the construction of Clark Hall. Source:[Center for Southwest Research]* 
