@@ -15,9 +15,9 @@ layout: essay
 ---
 
 
-La Posada Dining Hall has stood proudly at the northeastern residential section of the University of New Mexico's Albuquerque campus since 1969. The story of its creation represents UNM's history of perseverance. It's function today is the same as it always has been: to give students a space for connection and community.
+The La Posada Dining Hall has stood proudly at the northeastern residential section of the University of New Mexico's Albuquerque campus since 1969. The story of its creation represents UNM's history of perseverance. Though the buliding has changed many a time, it's function today is the same as it always has been: to give students a space for connection and community.
 
-## Origins: The expansion of UNM's residential campus, 1965–1969
+## Origins: La Posada's first phase
 
 La Posada emerged from a major period of campus development during the 1960s. In October 1965, the New Mexico Board of Educational Finance approved a university revenue-bond issue to finance several significant construction projects. These included The Pit basketball arena, an Olympic swimming pool, and the Laguna and DeVargas residence halls, along with La Posada dining hall. The projects reflected UNM's growing enrollment and its efforts to develop a more substantial residential campus.
 
