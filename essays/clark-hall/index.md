@@ -29,7 +29,6 @@ In 1951, UNM had finally opened up the new chemistry building that awaited stude
   class="img-center"
   width="100%"
   caption="Sketch of Clark Hall building: [Center for Southwest Research]"
-  image-path="Clark-hall-sketch.jpeg"
 %}
 
 
