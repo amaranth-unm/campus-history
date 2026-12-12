@@ -3,7 +3,7 @@
 title: Castetter Hall
 author: America Gandarilla-Quian
 category: Academic Building                 # change to a category from the student 
-header-image: castetter-hall-#21.jpg  # the filename of your own image
+header-image: castetter-hall-21.jpn  # the filename of your own image
 header-caption: UNM Archives
 
 # Fill these in later, once your research is under way.
