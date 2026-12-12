@@ -100,7 +100,7 @@ Records emphasize the significant impact of both men. By naming building section
 
 
 
-## ScrollStory Components
+## Modern Expansion and Architectural Preservation
 
 These components break out of the text column and take over the screen. They are dramatic, and they are easy to overuse. One scrollstory section in an essay is usually plenty, and it should carry a moment that deserves the emphasis: a building going up, a protest, a demolition, a plan that was never built.
 
