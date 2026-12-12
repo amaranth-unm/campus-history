@@ -36,9 +36,9 @@ This renovation had many delays due to the contractors, J&R Restaurant Equipment
 
 
 {% assign carousel_images =
-"La-Posada-Rennovation-1.jpg,
-La-Posada-Rennovation-2.jpg,
-La-Posada-Rennovation-3.jpg" | split: ','
+"La-Posada-Rennovation-1.JPG,
+La-Posada-Rennovation-2.JPG,
+La-Posada-Rennovation-3.JPG" | split: ','
 %}
 
 {% assign carousel_headers =
