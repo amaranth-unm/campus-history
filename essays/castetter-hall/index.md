@@ -24,7 +24,7 @@ The year 1952 saw two landmarks for the University of New Mexico: Castetter Hall
 
 Keep this lead paragraph first, before any heading or component. Open with a scene, a question, or a problem, and give readers a reason to care about your topic.
 
-## Opening Historical Problem
+## UNM's Early Biology Years
 
 Use this section to set up the historical problem your essay investigates. What seems obvious about your topic today? What does the archive reveal that complicates that first impression?
 
