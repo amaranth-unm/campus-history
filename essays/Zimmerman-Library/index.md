@@ -42,20 +42,19 @@ Let's first talk about how the Zimmerman Library came to be. The first “librar
 
 {% assign images = "zimmerman-library-one.jpeg, 
 zimmerman-library-two.jpeg, 
-zimmerman-library-three.jpeg" |
- %}
+zimmerman-library-three.jpeg" |split: ',' %}
 
 {% assign headers =
 First Library,
 First stand-alone library,
 Zimmerman Library!
-%}
+| split: ',' %}
 
 {% assign captions =
 This is a picture of the first building library books were kept it. As you scroll you can see the progress the libraries have made over the years. Came from (Vescio & University of New Mexico, 2025)|
 This is the second upgrade to the library in 1926. Also came from (Vescio & University of New Mexico, 2025)|
 As we can see this is the Zimmerman Library we all know and love. From (Vescio & University of New Mexico, 2025)| 
-%}
+| split: ',' %}
 
 
 
