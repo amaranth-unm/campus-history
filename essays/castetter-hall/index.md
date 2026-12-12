@@ -4,7 +4,7 @@ title: Castetter Hall
 author: America Gandarilla-Quian
 category: Academic Building                 # change to a category from the student guide
 header-image: sample-archive-photo.jpg   # the filename of your own image
-header-caption: Replace with where your header image came from. Plain text only, no links.
+header-caption: UNM Archives
 
 # Fill these in later, once your research is under way.
 card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
