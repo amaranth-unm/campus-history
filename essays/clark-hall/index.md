@@ -69,7 +69,7 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
 
 Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
-## Evidence
+## Construction and Contributers
 
 Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
 
