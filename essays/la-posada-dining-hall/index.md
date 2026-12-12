@@ -42,15 +42,15 @@ La-Posada-Rennovation-3.JPG" | split: ','
 %}
 
 {% assign carousel_headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
+"Floor Plan,
+Sprinkler Riser Detail,
+Water Piping Isometric" | split: ','
 %}
 
 {% assign carousel_captions =
-"Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Explain what this slide adds to the story. Collection name, box number.|
-Replace this caption. Plain text only, so write the source out instead of linking. Collection name, box number." | split: '|'
+"Blueprints for the 1976 remodeling's new floor plan. The dteails include proper dimensions and descriptive plans. Center for Southwest Research, University of New Mexico, Dept. of Facility Planning Architectural Drawings, stack 13, Drawer 01.|
+Blueprints for the Sprinkler system, not to scale. Center for Southwest Research, University of New Mexico, Dept. of Facility Planning Architectural Drawings, stack 13, Drawer 01.|
+Blueprints for the Piping plans. Center for Southwest Research, University of New Mexico, Dept. of Facility Planning Architectural Drawings, stack 13, Drawer 01." | split: '|'
 %}
 
 {% include images/carousel.html
