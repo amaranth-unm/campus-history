@@ -96,7 +96,11 @@ Replace this with a caption for the second image. Grid captions accept [Markdown
 
 ## Edward Castetter and Loren Potter's Legacy
 
-Use this section to explain chronology. What changed, when, and why? What stayed the same? Which people or institutions had the power to shape what happened?
+Castetter Hall was named for Dr. Edward Castetter, a distinguished academic who led the Biology Department. During his nearly 30-year leadership, the department expanded its faculty fourfold and broadened its undergraduate and graduate programs. His guidance established biology as a major discipline at UNM.
+
+In the 1960s, Dr. Loren Potter continued this progress by diversifying departmental teaching and research. This ongoing expansion required more space, leading to the construction of the Potter Wing.
+
+Records emphasize the significant impact of both men. By naming building sections after them, the university preserves their legacy and recognizes the importance of academic leadership in institutional development.
 
 <!-- Before/after slider. Both images must be roughly the same shape, because the slider
      is sized from the first image and crops the second one to match. -->
