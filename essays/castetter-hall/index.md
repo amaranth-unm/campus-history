@@ -127,6 +127,12 @@ The development earned LEED Silver certification for its sustainable design. By 
 
 These upgrades reflect changing priorities in higher education. As a result, Castetter Hall functions as both a center for biological inquiry and a building designed for environmental preservation.
 
+  {% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="UNM Biology Greenhouse 2023. #21"
+  image-path="UNM Biology Greenhouse.jpg"
+%}
 
 ## Why This History Matters
 
