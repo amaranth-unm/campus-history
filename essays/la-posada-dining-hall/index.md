@@ -17,13 +17,13 @@ layout: essay
 
 The La Posada Dining Hall has stood proudly at the northeastern residential section of the University of New Mexico's Albuquerque campus since 1969. The story of its creation represents UNM's history of perseverance. Though the buliding has changed many a time, it's function today is the same as it always has been: to give students a space for connection and community.
 
-## Origins: La Posada's first phase
+## Origins: La Posada's Construction
 
 La Posada emerged from a major period of campus development during the 1960s. By 1966, the New Mexico Board of Educational Finance approved funding for several significant construction projects. These included the Laguna and DeVargas residence halls along with La Posada dining hall. The architectural team included Ernest J. Kump and William W. Ellison serving as the project's architect. The original concept and feeling for the project was to encourage a sense of community among students rather than simply providing conventional dormitory accommodations. This explains the emphasis placed on the connected courtyard between both dorms and La Posada. That can be attributed to the landscape architects Garrett Eckbo, Dean, Austin & Williams who contributed to the surrounding landscape design. La Posada was completed by September 8th, 1969. 
 
 
 
-## The building and its evolving role, 1970s–2000s
+## Changes: The First Renovation
 
 La Posada's architectural development involved some important decisions during its planning. A student-produced history published by UNM's Amaranth Digital Humanities Studio identifies Sherman Smith, the university's recently appointed administrative vice president, as responsible for revising the original plans. Smith increased the building's maximum capacity to 1,525 people by enclosing the central patio, which had originally been intended as an open-air space. This decision substantially changed the building's interior arrangement and its relationship to the surrounding courtyard.
 
@@ -33,7 +33,7 @@ La Posada also received professional recognition. In 1973, Ernest J. Kump, Willi
 
 Over subsequent decades, the building remained an important part of the residential campus. Its role extended beyond providing meals: it offered students a shared place to socialize, study, and interact with fellow residents. Photographs from the 1970s and 1980s, reproduced in the UNM Campus Histories project, document changes to its courtyard and surrounding spaces.
 
-## Twenty-first-century changes: 2015–2017
+## La Posada's Final Look
 
 One of the most significant changes to La Posada's operation came in fall 2015, when the dining hall began offering 24-hour service. According to a September 12, 2016, UNM Newsroom article by Shar Spalding, the decision followed feedback from students and parents, who wanted students to have a safe place to eat and gather late at night.
 
@@ -45,7 +45,7 @@ Construction began in May 2017, following the dining hall's closure on May 13. T
 
 La Posada reopened following the summer renovation. On August 30, 2017, UNM held an official reopening celebration, the #EatLikeALobo Block Party. University President Abdallah, Associate Vice President Chris Vallejos, and Chartwells regional vice president Nadeem Zafar participated in the event, which included a ceremonial ribbon cutting.
 
-## La Posada in the present day
+## How This Represents Us Today
 
 The 2017 renovation represented an effort to preserve La Posada's original purpose while adapting it to contemporary student needs. At the time of reopening, Chartwells Resident District Manager Paul Wilson-Scott reported that the facility served between 3,000 and 5,000 meals daily, amounting to more than one million meals during an academic year.
 
