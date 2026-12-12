@@ -63,6 +63,7 @@ An expansion of the building was planned during the later years in the 60’s. J
 
 The design of the building was taken to have a more modern approach as recommended by Meem, Holien, and Hill. The building on the outside was to increase in size, while having large glass windows in order to provide natural lighting to the inside of the building. Stucco and concrete constructions were incorporated to the design of the exterior, while also having a decorative main entrance into the building. For the interior, they wanted excessive, spacious classrooms for lecture halls and chemistry equipment being used by students. There was a need in the accommodation for its scientific major as it specialized in that type of field for education. They wanted to provide that natural lighting essence through incorporating bigger windows that were higher up, so distractions were limited towards what was going on in and outside of the classrooms. Several floors were added, with a North, East, South, and West elevation mapped out of the building to plan out where each lecture hall and science room would be added. The immediate education needs were essential in providing a future expansion towards the element of student’s academic success in their scientific fields and studies. 
 
+![Clark Hall Interior Design Image](Clark-hall-interior-design.jpeg)
 
 ## Clark Hall Today 
 
