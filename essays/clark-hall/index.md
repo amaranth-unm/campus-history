@@ -45,12 +45,9 @@ An expansion of the building was planned during the later years in the 60’s. J
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
      Keep it centered, not floated. -->
 
-[Historic Clark Hall Document](Clark-hall-document.jpeg) 
-{% include images/figure.html
-  class="img-center"
-  width="55%"
-  image="Clark-hall-document.jpeg"
-  caption="Clark Hall document discussing the proposed addition of a new chemistry building. Source: Center for Southwest Research."
+[Historic Clark Hall Construction Image](Clark-hall-construction.jpeg) 
+
+  caption="Clark Hall Construction image showcasing construction workers building Clark Hall."
 %}
 
 
