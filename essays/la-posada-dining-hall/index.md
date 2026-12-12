@@ -49,6 +49,10 @@ La Posada reopened following the summer renovation. On August 30, 2017, UNM held
 
 
 
+
+
+
+
 {% capture bibliography %}
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
 - Replace this with your second source.
