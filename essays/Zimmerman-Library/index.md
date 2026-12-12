@@ -4,7 +4,7 @@ title: Zimmerman Library
 author: Sophia Rohr 
 category: Academic Building    # change to a category from the student guide
 header-image: IMG_9130.jpeg   # the filename of your own image
-header-caption: Picture of west entrance. 
+header-caption: Picture I took of west entrance. 
 
 # Fill these in later, once your research is under way.
 card-description: The Zimmerman Library is more then a library, it reflects the growth of the university, pueblo revival architecture, and cultural history. Through researching its orgins, architctural features, and controversial murals, I found a lot more to the library then I thought there was.
@@ -14,7 +14,7 @@ start: 1938
 layout: essay
 ---
 
-What comes to mind when you hear the word library? For me, that is a quiet place with books, but the Zimmerman Library is so much more than that. It is a very big staple for any student who goes to The University of New Mexico, whether it's studying with friends, getting help with a class from the tutoring department, looking through the archives in the Southwest Research Center, or getting a fun drink from Cà Phê Culture. At the same time, the building itself holds a lot of history and culture. 
+What comes to mind when you hear the word library? For me, that is a quiet place with books, but the Zimmerman Library is so much more than that. It is a very big staple for any student who goes to The University of New Mexico, whether it's studying with friends, getting help with a class from the tutoring department, looking through the archives in the Southwest Research Center, or getting a fun drink from Cà Phê Culture. While at the same time, the building itself holds a lot of history and culture. 
 
 
 ## The Architecture and design of zimmerman library 
@@ -70,7 +70,7 @@ As much as the library was loved, it also had some controversial parts to it. Th
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="This shows all of the murals before they were removed. Came from UNM news"
+  caption="Using this older picture we can see why it was controversial and why people felt the way they did. Came from UNM news"
   image-path="murals-image.jpg"
 %}
 
@@ -93,6 +93,7 @@ pls4e. (2018, July 24).
 - University of New Mexico. (2014, September 15). Kenneth Adams: “The anglo-americans,” “the native americans,” “the Spanish-americans,” and “the union of native, spaniard, and anglo.” Zimmerman Library, University of New Mexico. https://www.newdealartregistry.org/artist/Adamskenneth/
 - Whitt, R. (2018, January 25). Studying public art through a lens of history & higher learning. UNM UCAM Newsroom. https://news.unm.edu/news/studying-public-art-through-a-lens-of-history-higher-learning
 - University of New Mexico. (2026, October 22). Three peoples murals in Zimmerman Library: 1990S. Research Guides at University of New Mexico. https://libguides.unm.edu/c.php?g=1168686&p=8540897
+- Mirage 1964, found in southwest research center.
 {% endcapture %}
 
 {% include typography/bibliography.html
