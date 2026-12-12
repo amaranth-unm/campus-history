@@ -40,11 +40,10 @@ Every image needs a caption, including this one. A caption should explain what t
 Let's first talk about how the Zimmerman Library came to be. The first “library” at UNM was opened in 1892 and started out in one room and expanded to one floor of the main building, which is now Hodgin Hall. By 1893, it held around 1000 volumes and was kept up by Mathias Lambert Custers, the first librarian. In 1926, the first stand-alone library was built on campus and now had the capacity to hold 125,000 books. (And more students!) The collections were hand-carried from the main building to the new library and were managed by two librarians and two student workers. Unfortunately, the library collections outgrew this space pretty quickly, and finally the Zimmerman Library was born! But it wasn't called that just yet. It officially opened on April 1, 1938, and was staffed by students and staff alike. The library now had around 54,000 volumes that had to be hand-carried to the new library, and it ended up taking two weeks to move them all into the new building. After that, the library went under some more renovations for even more books and eventually, in 1961, was given its iconic name, the Zimmerman Library. 
 
 
-{% assign images =
-zimmerman-library-one.jpeg,
-zimmerman-library-two.jpeg,
-zimmerman-library-three.jpeg
-%}
+{% assign images = "zimmerman-library-one.jpeg, 
+zimmerman-library-two.jpeg, 
+zimmerman-library-three.jpeg" |
+ %}
 
 {% assign headers =
 First Library,
