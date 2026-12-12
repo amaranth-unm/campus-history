@@ -51,10 +51,6 @@ Since the 1950s, UNM’s Mitchell Hall has transformed from a rigid, old-school 
 
 Over the decades, heavy daily use left the building dark, cramped, and outdated. During its major 2009 renovation, UNM preserved the historic Pueblo-style architecture outside while completely updating the inside. Adding smart technology, better climate control, and improved physical access transformed it from a basic post-war lecture hall into a modern, inclusive space for today’s students.
 
-<!-- Carousel: use when you have three or more images that belong together but do not
-     each need their own paragraph. Images are split on commas, captions on the | character.
-     Carousel captions are plain text: Markdown links will NOT work here, so write out
-     the collection name and box number instead of linking. -->
 
 {% assign images =
 "Mitchell Hall forsythia in snow.jpg,
