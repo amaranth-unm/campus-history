@@ -33,7 +33,6 @@ The Zimmerman Library was built in 1938 and designed by architect John Gaw Meem,
   image-path="zimmerman-library.jpeg"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
 ## The history and beginnings of Zimmerman Library 
 
@@ -71,11 +70,11 @@ As much as the library was loved, it also had some controversial parts to it. Th
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
+  caption="This shows all of the murals before they were removed. Came from UNM news"
+  image-path="murals-image.jpg"
 %}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+
 
 ## What AI left out 
 
@@ -87,11 +86,13 @@ Overall, the Zimmerman Library is so much more than a quiet place with a bunch o
 {% capture bibliography %}
 - Mirage Yearbook from 1967 
 - Taylor, Anne, et al. Southwestern Ornamentation & Design : The Architecture of John Gaw Meem. 1st ed, Sunstone Press, 1989.
-- Vescio, P., & University of New Mexico. (2025, January 7). “Then and now” - love in the archives 2025. University of New Mexico. University of New Mexico Library Research Guides. https://libguides.unm.edu/c.php?g=1444605&p=10738069
-pls4e. (2018, July 24). Zimmerman Library. SAH Archipedia. https://sah-archipedia.org/buildings/NM-01-001-0020
-University of New Mexico. (2014, September 15). Kenneth Adams: “The anglo-americans,” “the native americans,” “the Spanish-americans,” and “the union of native, spaniard, and anglo.” Zimmerman Library, University of New Mexico. https://www.newdealartregistry.org/artist/Adamskenneth/
-Whitt, R. (2018, January 25). Studying public art through a lens of history & higher learning. UNM UCAM Newsroom. https://news.unm.edu/news/studying-public-art-through-a-lens-of-history-higher-learning
-University of New Mexico. (2026, October 22). Three peoples murals in Zimmerman Library: 1990S. Research Guides at University of New Mexico. https://libguides.unm.edu/c.php?g=1168686&p=8540897
+- Vescio, P., & University of New Mexico. (2025, January 7). “Then and now” - love in the archives 2025. University of New Mexico. 
+- University of New Mexico Library Research Guides. https://libguides.unm.edu/c.php?g=1444605&p=10738069
+pls4e. (2018, July 24). 
+- Zimmerman Library. SAH Archipedia. https://sah-archipedia.org/buildings/NM-01-001-0020
+- University of New Mexico. (2014, September 15). Kenneth Adams: “The anglo-americans,” “the native americans,” “the Spanish-americans,” and “the union of native, spaniard, and anglo.” Zimmerman Library, University of New Mexico. https://www.newdealartregistry.org/artist/Adamskenneth/
+- Whitt, R. (2018, January 25). Studying public art through a lens of history & higher learning. UNM UCAM Newsroom. https://news.unm.edu/news/studying-public-art-through-a-lens-of-history-higher-learning
+- University of New Mexico. (2026, October 22). Three peoples murals in Zimmerman Library: 1990S. Research Guides at University of New Mexico. https://libguides.unm.edu/c.php?g=1168686&p=8540897
 {% endcapture %}
 
 {% include typography/bibliography.html
