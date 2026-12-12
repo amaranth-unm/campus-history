@@ -97,7 +97,7 @@ In 1984, the Geography Department requested and was approved to move into Bandel
   width="100%"
   caption="Drawing 1 that the Geography Department submitted. This plan is the old floor plan of the dining hall. Center for Southwest Research, Facility Planning Archives 028, Box #15."
   image-path="bandelier-geographydesign2.png
-"w
+"
 %}
 
 {% include images/figure.html
