@@ -49,6 +49,9 @@ An expansion of the building was planned during the later years in the 60’s. J
 
   caption="Clark Hall Construction image showcasing construction workers building Clark Hall."
 %}
+[Historic Clark Hall Construction Planning Image](Clark-hall-construction-planning.jpeg) 
+
+  caption="Clark Hall Construction planning image showcasing the drawn out design of the building."
 
 
 ## Interior and Exterior Design: 
