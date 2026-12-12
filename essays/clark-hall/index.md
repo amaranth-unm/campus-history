@@ -23,6 +23,15 @@ Keep the above lead paragraph first. Do not put an image, a heading, or any othe
 
 In 1951, UNM had finally opened up the new chemistry building that awaited students after consistently being taught in Hodgin Hall. This new building would then be called Clark Hall, after paying homage to the chemistry professor during this time John D. Clark. After continuous complaints about the campus which held chemistry teachings, this new hall would open up a spacious building with four rooms on each floor, laboratories, and storage room for chemical equipment, allowing students to be more involved with their education through a new chemistry hall established at UNM.  
 
+![Historic Drawing of Clark Hall](Clark-hall-sketch.jpeg) 
+
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Sketch of the exterior design of the Clark Hall building: [Center for Southwest Research]"
+  image-path="Clark-hall-sketch.jpeg"
+%}
+
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
 ## John Dustin Clark 
