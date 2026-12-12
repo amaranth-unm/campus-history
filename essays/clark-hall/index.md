@@ -19,11 +19,9 @@ The Clark Hall building has been around for 75 years, creating a space for stude
 
 Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
-## Main Story
+## Background
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
-
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
+In 1951, UNM had finally opened up the new chemistry building that awaited students after consistently being taught in Hodgin Hall. This new building would then be called Clark Hall, after paying homage to the chemistry professor during this time John D. Clark. After continuous complaints about the campus which held chemistry teachings, this new hall would open up a spacious building with four rooms on each floor, laboratories, and storage room for chemical equipment, allowing students to be more involved with their education through a new chemistry hall established at UNM.  
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
