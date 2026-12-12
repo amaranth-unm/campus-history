@@ -21,7 +21,12 @@ The La Posada Dining Hall has stood proudly at the northeastern residential sect
 
 La Posada emerged from a major period of campus development during the 1960s. By 1966, the New Mexico Board of Educational Finance approved funding for several significant construction projects. These included the Laguna and DeVargas residence halls along with La Posada dining hall. The architectural team included Ernest J. Kump and Associates, with William W. Ellison serving as the project's architect. The original concept and feeling for the project was to encourage a sense of community among students rather than simply providing conventional dormitory accommodations. This explains the emphasis placed on the connected courtyard between both dorms and La Posada. That can be attributed to the landscape architects Garrett Eckbo, Dean, Austin & Williams who contributed to the surrounding landscape design. La Posada was completed by September 8th, 1969. 
 
-
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="La Posada under construction in 1968. Shows how quickly the construction becgan after finally being approved. Source: [Center for Southwest Research](https://econtent.unm.edu/) ."
+  image-path="Dining-Hall-La-Posada-Under-Construction-View-From-Above.jpg"
+%}
 
 ## Changes: The First Renovation
 
