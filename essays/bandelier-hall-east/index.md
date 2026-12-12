@@ -82,7 +82,7 @@ Some of the options of languages that students could listen in the lab. Center f
   captions=captions
 %}
 
-However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, resulting in a request for a larger building by 1964. A request was sent to the University Architect of a new two-story addition to Joaquin Ortega Hall by the Language department so that it may continue operations in the hall there for 15 more years. It was rejected, the University instead opting to build a new, larger building on the East side of nearby Mitchell Hall. Thus, once the new Ortega Hall was completed in 1971, the old Joaquin Ortega Hall was once again left with no purpose, and a shared name.
+However, it was quickly understood by the growing department that the hall was too small for so many professors, interns, and students, resulting in a request for a larger building by 1964. A request was sent to the University Architect of a new two-story addition to Joaquin Ortega Hall by the Language department so that it may continue operations in the hall there for 15 more years. Raymond R. MacCurdy, Chairman of the Language Department stated: "Office space in Ortega Hall is already insufficient to accommodate satisfactorily, much less comfortably, the present staff." It was rejected, the University instead opting to build a new, larger building on the East side of nearby Mitchell Hall. Thus, once the new Ortega Hall was completed in 1971, the old Joaquin Ortega Hall was once again left with no purpose, and a shared name.
 
 {% include typography/aside.html
   class="center"
