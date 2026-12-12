@@ -76,7 +76,10 @@ Construction began in mid-October 2016. The renovation introduced a new, safer m
 Because of this building's long history, La Posada is more than a simple dining hall. Through every renovation the heart of the project has always been there, the desire of eveyone working on this project to create a sense of connection between all university students. This story is one of perseverance despite all setbacks, and a tale of determination no matter the circumstances. Most importantly, this building perfectly represents the community of UNM and New Mexico as a whole. This is a place where all people on campus can meet, eat, and join eachother somewhere safe and confortable.
 
 
-
+{% include typography/aside.html
+  class="center"
+  text="It’s a place to gather and have study groups and eat freshly cooked food, Timothy Backes, UNM News, Sept. 12, 2016"
+%}
 
 
 {% capture bibliography %}
