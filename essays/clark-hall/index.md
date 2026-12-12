@@ -87,6 +87,9 @@ An expansion of the building was planned during the later years in the 60’s. J
 
 Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
 
+## Interior and Exterior Design: 
+
+
 ## Why This History Matters
 
 End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
