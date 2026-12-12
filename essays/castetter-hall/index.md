@@ -39,11 +39,11 @@ The UNM Department of Biology's historical records trace this academic evolution
   text="Replace this pullquote with one vivid sentence from your essay or from a primary source."
 %}
 
-Your prose should still carry the main argument. Pullquotes are highlights, not substitutes for explanation. Use them sparingly when a phrase or source deserves extra attention.
 
-When you are quoting a historical source at more length, use a Markdown blockquote instead, and attach a footnote to the end of it:
 
-> Replace this with a quotation from a document, letter, newspaper, or oral history that is worth reading in full. Blockquotes work best when the language itself is the evidence.[^quotesource]
+
+
+>
 
 ## Construction of Castetter Hall 1952
 
