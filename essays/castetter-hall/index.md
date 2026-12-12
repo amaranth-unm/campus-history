@@ -134,14 +134,15 @@ These upgrades reflect changing priorities in higher education. As a result, Cas
   image-path="UNM Biology Greenhouse.jpg"
 %}
 
-## Why This History Matters
+## Why Castetter Hall Matters
 
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay?[^archivegap]
+Castetter Hall remains a cornerstone of the University of New Mexico’s (UNM) academic and architectural history. Located on Yale Mall, the building serves as a central hub for those pursuing degrees in medicine, biological sciences, ecology, and related fields.
 
-Footnotes are optional but useful when a specific claim needs a specific source and the bibliography is too blunt an instrument. Every footnote has two halves: a marker like `[^archivegap]` where the claim appears, and a matching definition at the bottom of the file. The numbering happens automatically.
+While the facility’s historic design honors the institution’s traditions, its modern features reflect evolving educational methods. However, current records provide little detail regarding the daily experiences of the students, instructors, and lab staff who have worked there over the years.
 
-[^quotesource]: Replace this with the source for the blockquote above: collection name, box, folder, and a link if the item is digitized.
-[^archivegap]: Replace this with a footnote. These definitions live at the bottom of the file no matter where their markers appear.
+Safeguarding the legacy of Castetter Hall requires recognizing its physical changes alongside the many people who expanded scientific understanding within its walls. The building’s continued use connects the university's historical achievements with today's scholarly opportunities.
+
+
 
 {% capture bibliography %}
 - Replace this with a book, article, archival collection, or digital source. Include enough detail that someone else could find it.
