@@ -7,8 +7,8 @@ header-image: Clark-hall-building.jpg  # the filename of your own image
 header-caption: UNM Digital Collections
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+card-description: The development of Clark Hall as a building undergoing construction for academic measures. Students who will pursuit sceintifc studies will be impacted heavily by the result of the building, and what it has to offer for those who need the kind of space it provided in order to accomdodate those studies. 
+start:                                   # 1907
 
 # Leave this line as it is.
 layout: essay
