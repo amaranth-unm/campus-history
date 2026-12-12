@@ -25,7 +25,7 @@ La Posada emerged from a major period of campus development during the 1960s. By
   class="img-center"
   width="100%"
   caption="La Posada under construction in 1968. Shows how quickly the construction began after finally being approved. Source: [Center for Southwest Research](https://econtent.unm.edu/) ."
-  image-path="Dining-Hall-La-Posada-Under-Construction-View-From-Above.jpg"
+  image-path="dining-hall-la-posada-under-construction-view-from-above.jpg"
 %}
 
 ## Changes: The First Renovation
@@ -36,9 +36,9 @@ This renovation had many delays due to the contractors, J&R Restaurant Equipment
 
 
 {% assign carousel_images =
-"La-Posada-Rennovation-1.JPG,
-La-Posada-Rennovation-2.JPG,
-La-Posada-Rennovation-3.JPG" | split: ','
+"la-posada-rennovation-1.JPG,
+la-posada-rennovation-2.JPG,
+la-posada-rennovation-3.JPG" | split: ','
 %}
 
 {% assign carousel_headers =
@@ -66,8 +66,8 @@ The biggest changes to La Posada throughout it's history come from 2015, where t
 Construction began in mid-October 2016. The renovation introduced a new, safer main entrance, improved accessibility, upgraded HVAC systems, and new natural lighting. The most important additions were the new food stations. These included a salad bar, a 'Red or Green' station with New Mexican foods, vegetarian and allerygy-sensitive options, and a Chef Innovation Station, where chefs prepared customized meals in front of diners as the centerpeice. La Posada reopened on August 30, 2017, with UNM holding an official reopening celebration, the #EatLikeALobo Block Party. The project was such a success it was awarded the 2017 AIA Architectural Design Award's "Honor Award-Interior Architecture"
 
 {% include images/juxtapose.html
-  image1="Student-Publications-Dining-Hall.jpg"
-  image2="La-Posada-Today.jpg"
+  image1="student-publications-dining-hall.jpg"
+  image2="la-posada-today.jpg"
   caption="La Posada in 2 very different times. The look may be different, but it's purpose and meaning have stayed the same. Image 1:https://econtent.unm.edu Student Publications- Dining Hall. Image 2: https://www.va-architects.com/projects-highered/la-posada-dining-hall La Posada Dining Hall."
 %}
 
