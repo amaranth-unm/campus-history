@@ -14,7 +14,8 @@ start:                                   # 1907
 layout: essay
 ---
 
-This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
+The Clark Hall building has been around for 75 years, creating a space for students who are interested in partaking in academic fields such as chemistry, engineering, or other science courses. It has been created to be a space of student collaboration and academic studies. 
+
 
 Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
 
