@@ -48,12 +48,12 @@ An expansion of the building was planned during the later years in the 60’s. J
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
      Keep it centered, not floated. -->
 
+
 {% include images/figure.html
   class="img-center"
   width="55%"
-  ![Document of Clark Hall](Clark-hall-document.jpeg)
-  caption="Clark Hall document that discusses that proposes the addition of a new chemistry building:[Center for Southwest Research]" 
-  image-path="sample-primary-source.jpg"
+  image="Clark-hall-document.jpeg"
+  caption="Clark Hall document discussing the proposed addition of a new chemistry building. Source: Center for Southwest Research."
 %}
 
 Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
