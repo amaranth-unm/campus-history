@@ -119,7 +119,7 @@ Although FBT Architects' project summary clarifies the reasoning for these archi
   image-path="Castetter-Hall.jpg"
 %}
 
-## Green House
+## Greenhouse
 
 A major expansion milestone featured six rooftop research greenhouses. These units possess independent climate and humidity controls, allowing researchers to conduct experiments under diverse environmental conditions.
 
