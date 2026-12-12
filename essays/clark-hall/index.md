@@ -71,7 +71,7 @@ Delete the carousel if you do not have a set of images that works this way. Thre
 
 ## Construction and Contributers
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
+An expansion of the building was planned during the later years in the 60’s. J. L. Riebisomer was a professor who specialized in chemistry and is who the right wing of the building is named after. Plans for the overall building were established in 1951, with Edward Holien and John Gaw Meem dedication to the architectural design of the building itself. They both were put to complete plans in the process of this academic building being constructed and the design they were to withhold. They also went through the process of being involved with a construction contractor referred to as K.L. House Construction Company. They had gone down a more modern approach when designing the structural aspects of this building. However, the planning and construction couldn’t have been done without UNM president David S. Hill, who contributed to the access of several academic buildings through financial improvements, faculty development, and an expansion of some of the academic programs. He held a large impact in the success of the Clark Hall building as he was an important figure behind development for this structure. 
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
