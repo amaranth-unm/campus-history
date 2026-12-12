@@ -45,7 +45,7 @@ Construction began in May 2017, following the dining hall's closure on May 13. T
 
 La Posada reopened following the summer renovation. On August 30, 2017, UNM held an official reopening celebration, the #EatLikeALobo Block Party. University President Abdallah, Associate Vice President Chris Vallejos, and Chartwells regional vice president Nadeem Zafar participated in the event, which included a ceremonial ribbon cutting.
 
-
+## What This Represents
 
 
 
