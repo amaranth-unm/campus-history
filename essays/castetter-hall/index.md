@@ -20,7 +20,7 @@ popup-teaser: One sentence for the map and homepage   # used there instead of ca
 layout: essay
 ---
 
-This advanced starter contains one working example of every component the site offers. It is a parts catalog, not a model essay. **Delete every component you do not need.** A clean essay with four well-chosen images beats a cluttered one that uses all of these at once.
+The year 1952 saw two landmarks for the University of New Mexico: Castetter Hall was built, and the first ever UNM doctoral degree in biology was awarded. Initially the building was intended to be used for teaching, but in time it evolved to provide facility for more scientific research and investigation. Today the building still stands, having undergone a series of expansions with some of the original design being combined with newer laboratory space and modern roof top greenhouses. The changes represent the growing and expanding of research, teaching and scientific study within UNM.
 
 Keep this lead paragraph first, before any heading or component. Open with a scene, a question, or a problem, and give readers a reason to care about your topic.
 
