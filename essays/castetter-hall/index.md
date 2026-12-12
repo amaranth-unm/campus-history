@@ -110,8 +110,7 @@ Although FBT Architects' project summary clarifies the reasoning for these archi
 
 
 
-<!-- Single background image with a text box scrolling over it. Self-contained: no closing
-     include needed. Pass height and pre-box-space WITH units. -->
+
 
 {% include images/figure.html
   class="img-center"
@@ -120,6 +119,13 @@ Although FBT Architects' project summary clarifies the reasoning for these archi
   image-path="Castetter-Hall.jpg"
 %}
 
+## Green House
+
+A major expansion milestone featured six rooftop research greenhouses. These units possess independent climate and humidity controls, allowing researchers to conduct experiments under diverse environmental conditions.
+
+The development earned LEED Silver certification for its sustainable design. By incorporating advanced monitoring systems, energy-efficient lighting, and rainwater collection, FBT Architects demonstrated how ecological responsibility can be integrated into scientific facilities.
+
+These upgrades reflect changing priorities in higher education. As a result, Castetter Hall functions as both a center for biological inquiry and a building designed for environmental preservation.
 
 
 ## Why This History Matters
