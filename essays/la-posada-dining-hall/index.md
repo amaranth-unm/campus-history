@@ -33,11 +33,11 @@ This renovation had many delays due to the contractors, J&R Restaurant Equipment
 
 The biggest changes to La Posada throughout it's history come from 2015, where the dining hall began offering 24-hour service. Timothy Backes, then associate director of Business Operations, explained that the original idea was to give students somewhere to go at night. The extended hours also supported students with demanding class schedules and extracurricular commitments. This change resulted in another huge renovation for the building.
 
-Construction began in mid-October 2016. The renovation introduced a new, safer main entrance, improved accessibility, upgraded HVAC systems, and new natural lighting. The most important additions were the new food stations. These included a salad bar, a 'Red or Green' station with New Mexican foods, vegetarian and allerygy-sensitive options, and a Chef Innovation Station, where chefs prepared customized meals in front of diners as the centerpeice. La Posada reopened on August 30, 2017, with UNM holding an official reopening celebration, the #EatLikeALobo Block Party.
+Construction began in mid-October 2016. The renovation introduced a new, safer main entrance, improved accessibility, upgraded HVAC systems, and new natural lighting. The most important additions were the new food stations. These included a salad bar, a 'Red or Green' station with New Mexican foods, vegetarian and allerygy-sensitive options, and a Chef Innovation Station, where chefs prepared customized meals in front of diners as the centerpeice. La Posada reopened on August 30, 2017, with UNM holding an official reopening celebration, the #EatLikeALobo Block Party. The project was such a success it was awarded the 2017 AIA Architectural Design Award's "Honor Award-Interior Architecture"
 
 ## What This Represents
 
-
+Because of this building's long history, La Posada is more than a simple dining hall. Through every renovation the heart of the project has always been there, the desire of eveyone working on this project to create a sense of connection between all university students. This story is one of perseverance despite all setbacks, and a tale of determination no matter the circumstances. Most importantly, this building perfectly represents the community of UNM and New Mexico as a whole. This is a place where all people on campus can meet, eat, and join eachother somewhere safe and confortable.
 
 
 
