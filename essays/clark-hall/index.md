@@ -25,11 +25,7 @@ In 1951, UNM had finally opened up the new chemistry building that awaited stude
 
 ![Historic Drawing of Clark Hall](Clark-hall-sketch.jpeg) 
 
-{% include images/figure.html
-  class="img-center"
-  width="100%"
-  caption="Sketch of Clark Hall building: [Center for Southwest Research]"
-%}
+*A drawing of the Clark Hall building. Source:[Center for Southwest Research]* 
 
 
 ## John Dustin Clark 
