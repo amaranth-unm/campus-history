@@ -59,24 +59,10 @@ Mitchell Hall southeast corner.jpg" | split: ','
 %}
 
 {% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
+"north side of building, forsythia bushes in snow. Trees, wooden fence, and Ortega Hall in background.,
+Chain link fence, cement barriers, tree, brick-paved mall, and yuccas in planter.,
+northeast corner of building; turquoise and black building hall, trees, bushes, and gravel in raised bed around building, two people walking around corner." | split: ','
 %}
-
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
-
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
-
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
 ## Evidence
 
