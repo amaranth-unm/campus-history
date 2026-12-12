@@ -66,7 +66,7 @@ Since heavy construction and a process that involved getting a new science build
 
 {% capture bibliography %}
 - UNM College of Arts and Sciences. "The College of Arts and Sciences: A Centennial History: 1889-1990." (1990). https://digitalrepository.unm.edu/archives_documents/10 
-- Replace this with your second source.
+- Dorn Hooker, Van, and Melissa Howard. Only in New Mexico: An Architectural History of the University of New Mexico : The First Century, 1889-1989. University of New Mexico Press, 2000.  
 - Replace this with your third source.
 {% endcapture %}
 
