@@ -34,10 +34,10 @@ The UNM Department of Biology's historical records trace this academic evolution
 
 
 
-{% include typography/aside.html
-  class="right"
-  text="Replace this pullquote with one vivid sentence from your essay or from a primary source."
-%}
+
+  
+
+
 
 
 
