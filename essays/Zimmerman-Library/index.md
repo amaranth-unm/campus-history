@@ -21,7 +21,6 @@ What comes to mind when you hear the word library? For me, that is a quiet place
 
 The Zimmerman Library was built in 1938 and designed by architect John Gaw Meem, in Pueblo Revival style. This style was very dear to Meem, and he was first influenced by Carlos Vierra, a painter-photographer of the Indian pueblos. He let the environment speak to him and shape him, being respectful to what the land offered and what had gone before. He used these pueblo styles throughout the whole library, in most of his work. The exterior reflects the traditional Pueblo Revival style by using rounded, earth-toned walls, flat rooflines, and wooden beams extending from the walls. With the Pueblo style not stopping on the outside, the interior includes visible large wood beams on the ceiling, metal light fixtures, handcrafted furniture, earth tones, and cultural murals. It also has a nine-story book-stack tower, reflecting the importance of the library's growing collection of books. Other than the interior and exterior, the library has a huge collection of archives, a tutoring floor, reading and study rooms, and so much more. 
 
-.
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
@@ -47,30 +46,25 @@ Let's first talk about how the Zimmerman Library came to be. The first “librar
      the collection name and box number instead of linking. -->
 
 {% assign images =
-
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
+Screenshot 2026-12-11 at 4.50.08 PM,
+Screenshot 2026-12-11 at 4.50.30 PM,
+Screenshot 2026-12-11 at 4.51.01 PM
 %}
 
 {% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
+First "Library",
+First stand-alone library,
+Zimmerman Library!
 %}
 
 {% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
+This is a picture of the first building library books were kept it. As you scroll you can see the progress the libraries have made over the years. Came from (Vescio & University of New Mexico, 2025)|
+This is the second upgrade to the library in 1926. Also came from (Vescio & University of New Mexico, 2025)|
+As we can see this is the Zimmerman Library we all know and love. From (Vescio & University of New Mexico, 2025)| 
 %}
 
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
 
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
+
 
 ## The Controversy behind the Murals
 
