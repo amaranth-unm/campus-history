@@ -36,9 +36,7 @@ Every image needs a caption, including this one. A caption should explain what t
 
 ## John Dustin Clark 
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
-
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+John D. Clark, born in 1882, held a major impact towards the incoming students of UNM post WWI as their assistant professor in the chemistry department. He was someone who devoted much of their time and energy to the subject of chemistry itself, while also maintaining regular interests such as football during his free time. He came to UNM in 1907 who focused on his teachings surrounding geology at the time, ultimately becoming a highly respected faculty member during his time here. His impact came from his devotion in shaping the development of UNM through the nature of its scientific education offered to students. 
 
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
