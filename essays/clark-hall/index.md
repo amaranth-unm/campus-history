@@ -23,7 +23,7 @@ Keep the above lead paragraph first. Do not put an image, a heading, or any othe
 
 In 1951, UNM had finally opened up the new chemistry building that awaited students after consistently being taught in Hodgin Hall. This new building would then be called Clark Hall, after paying homage to the chemistry professor during this time John D. Clark. After continuous complaints about the campus which held chemistry teachings, this new hall would open up a spacious building with four rooms on each floor, laboratories, and storage room for chemical equipment, allowing students to be more involved with their education through a new chemistry hall established at UNM.  
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiqwwHdBC6m8WVd02ZVlGUmlOGv56fONXXqCRu9BnPsg&s=10"> 
+IMG_8773.jpeg
 
 {% include images/figure.html
   class="img-center"
