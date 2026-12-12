@@ -7,8 +7,8 @@ header-image: la-posada-dining-hall.jpg   # the filename of your own image
 header-caption: Dining Hall-La Posada-interior-stairs
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+card-description: La Posada's construction history is a complicated one. The story can teach us all about resolve and togetherness.
+start: 1966                                  # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
