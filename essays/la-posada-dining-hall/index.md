@@ -24,7 +24,7 @@ La Posada emerged from a major period of campus development during the 1960s. By
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="La Posada under construction in 1968. Shows how quickly the construction becgan after finally being approved. Source: [Center for Southwest Research](https://econtent.unm.edu/) ."
+  caption="La Posada under construction in 1968. Shows how quickly the construction began after finally being approved. Source: [Center for Southwest Research](https://econtent.unm.edu/) ."
   image-path="Dining-Hall-La-Posada-Under-Construction-View-From-Above.jpg"
 %}
 
