@@ -45,15 +45,15 @@ zimmerman-library-two.jpeg,
 zimmerman-library-three.jpeg" |split: ',' %}
 
 {% assign headers =
-First Library,
+"First Library,
 First stand-alone library,
-Zimmerman Library!
+Zimmerman Library!"
 | split: ',' %}
 
 {% assign captions =
-This is a picture of the first building library books were kept it. As you scroll you can see the progress the libraries have made over the years. Came from (Vescio & University of New Mexico, 2025)|
+"This is a picture of the first building library books were kept it. As you scroll you can see the progress the libraries have made over the years. Came from (Vescio & University of New Mexico, 2025)|
 This is the second upgrade to the library in 1926. Also came from (Vescio & University of New Mexico, 2025)|
-As we can see this is the Zimmerman Library we all know and love. From (Vescio & University of New Mexico, 2025)| 
+As we can see this is the Zimmerman Library we all know and love. From (Vescio & University of New Mexico, 2025)"|
 | split: ',' %}
 
 {% include images/carousel.html images=images headers=headers captions=captions %}
