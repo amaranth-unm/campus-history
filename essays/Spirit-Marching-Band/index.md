@@ -7,8 +7,8 @@ header-image: Trumpets.2023.gif   # the filename of your own image
 header-caption: UNM bands homepage
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+card-description: The History of not just the Marching Band but the Music Program and the Spirit of the University of New Mexico.
+start:                                   # 1915 , shown on the map
 
 # Leave this line as it is.
 layout: essay
@@ -191,6 +191,32 @@ End by returning to the present. How should readers see this campus place, perso
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
 - Replace this with your second source.
 - Replace this with your third source.
+{% endcapture %}
+
+{% include typography/bibliography.html
+  title="Bibliography"
+  content=bibliography
+%}
+{% capture bibliography %}
+- ["Society,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1025&context=unm_weekly_1913) *U.N.M. Weekly*, Vol. 16, No. 6, October 14, 1913, p. 3.
+- ["University Library Open to All State,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1018&context=unm_weekly_1915) *U.N.M. Weekly*, Vol. 18, No. 5, September 21, 1915, p. 1.
+- ["Band Men Organize,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1016&context=unm_weekly_1915) *U.N.M. Weekly*, Vol. 18, No. 3, September 7, 1915, p. 1.
+- ["Big Crowd Sees Football Event at State Fair,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1021&context=unm_weekly_1915) *U.N.M. Weekly*, Vol. 18, No. 8, October 12, 1915, p. 1.
+- New Mexico Military Institute, [*New Mexico Military Institute Catalog, 1914–1915*](https://nmmi.catalog.acalog.com/mime/media/19/107/1914-15.pdf), 1914–1915, pp. 12–15.
+- ["University Band Has New Uniforms; Gives a Downtown Concert,"](https://newspaperarchive.com/albuquerque-morning-journal-oct-10-1915-p-7/) *Albuquerque Morning Journal*, October 10, 1915, p. 7.
+- ["Band to Be Organized,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1024&context=unm_weekly_1919) *U.N.M. Weekly*, Vol. 22, No. 3, October 22, 1919, p. 1.
+- ["The Band,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1006&context=unm_yearbooks) *The Mirage*, 1928, p. 127.
+- ["October,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1035&context=unm_yearbooks) *The Mirage*, 1922, p. 106.
+- ["10 NM High School Bands to Play Sat.,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1084&context=daily_lobo_1952) *New Mexico Lobo*, Vol. 55, No. 31, November 21, 1952, p. 5.
+- Chester Painter, ["Marching Band,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1091&context=daily_lobo_1969) *New Mexico Lobo*, Vol. 73, No. 8, September 23, 1969, p. 1.
+- ["Marching Band,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1052&context=unm_yearbooks) *The Mirage*, 1975, p. 141.
+- Bob Lazar, ["UNM Marching Band,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1096&context=daily_lobo_1968) *New Mexico Lobo*, Vol. 72, No. 27, October 21, 1968, p. 1.
+- ["Varsity Wins Second Practice Game with United States Indian School,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1026&context=unm_weekly_1915) *U.N.M. Weekly*, Vol. 18, No. 13, November 16, 1915, p. 1.
+- Michael Welsh, ["Beyond the Call of Duty: World War I at the University of New Mexico,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=2953&context=nmhr) *New Mexico Historical Review*, January 1989, pp. 25–38.
+- ["Mixed Chorus Being Formed; Tenors Needed,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1017&context=daily_lobo_1936) *The Summer Lobo*, Vol. 6, No. 1, June 12, 1936, p. 1.
+- ["Governor Speaks,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1038&context=daily_lobo_1938) *The Summer Lobo*, Vol. 8, No. 5, July 8, 1938, p. 3.
+- ["Non-Music Majors Fill Band,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1108&context=daily_lobo_1970) *New Mexico Lobo*, Vol. 74, No. 26, October 16, 1970, p. 2.
+- ["UNM is site of band fiesta,"](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1125&context=daily_lobo_1979) *New Mexico Daily Lobo*, Vol. 83, No. 53, November 7, 1979, p. 2.
 {% endcapture %}
 
 {% include typography/bibliography.html
