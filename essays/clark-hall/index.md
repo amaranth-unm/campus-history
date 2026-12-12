@@ -32,7 +32,6 @@ In 1951, UNM had finally opened up the new chemistry building that awaited stude
   image-path="Clark-hall-sketch.jpeg"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
 ## John Dustin Clark 
 
