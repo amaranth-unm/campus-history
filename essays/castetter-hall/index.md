@@ -102,9 +102,13 @@ Records emphasize the significant impact of both men. By naming building section
 
 ## Modern Expansion and Architectural Preservation
 
-These components break out of the text column and take over the screen. They are dramatic, and they are easy to overuse. One scrollstory section in an essay is usually plenty, and it should carry a moment that deserves the emphasis: a building going up, a protest, a demolition, a plan that was never built.
+Evolving scientific techniques and technical advancements required Castetter Hall to obtain improved facilities. Following the 2008 westward expansion, FBT Architects constructed a 22,562-square-foot, three-story annex.
 
-Background images cannot carry a caption the way a figure does, so put the source note in the surrounding prose or in the text box itself.
+The designers incorporated current materials while respecting the core visual standards defined by John Gaw Meem. By linking the original building with new systems, this addition balanced historical conservation with modern functional needs.
+
+Although FBT Architects' project summary clarifies the reasoning for these architectural decisions, the records exclude precise figures for overall building costs. Additionally, the report fails to provide detailed qualitative accounts regarding how these renovations affected students.
+
+
 
 <!-- Single background image with a text box scrolling over it. Self-contained: no closing
      include needed. Pass height and pre-box-space WITH units. -->
