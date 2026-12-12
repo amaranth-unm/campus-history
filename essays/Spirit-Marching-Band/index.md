@@ -8,7 +8,7 @@ header-caption: UNM bands homepage
 
 # Fill these in later, once your research is under way.
 card-description: The History of not just the Marching Band but the Music Program and the Spirit of the University of New Mexico.
-start:                                   # 1915 , shown on the map
+start:  1915                                 #1915 , shown on the map
 
 # Leave this line as it is.
 layout: essay
@@ -40,7 +40,12 @@ On April 6th, 1917, the United States entered the First world war. During which 
 
 That was, until 1919, when the band was reorganized by Professor John Lukken 
 
-[picture of the article]. 
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption='The band gets reorganized after a period of no band being present at the university: "Band to be Reorganized,"'
+  image-path="BANDREORGANIZED.jpg"
+ %}
 
 This band was then under student leadership until 1925 
 
