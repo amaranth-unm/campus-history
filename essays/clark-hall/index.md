@@ -38,36 +38,7 @@ Every image needs a caption, including this one. A caption should explain what t
 
 John D. Clark, born in 1882, held a major impact towards the incoming students of UNM post WWI as their assistant professor in the chemistry department. He was someone who devoted much of their time and energy to the subject of chemistry itself, while also maintaining regular interests such as football during his free time. He came to UNM in 1907 who focused on his teachings surrounding geology at the time, ultimately becoming a highly respected faculty member during his time here. His impact came from his devotion in shaping the development of UNM through the nature of its scientific education offered to students. 
 
-<!-- Carousel: use when you have three or more images that belong together but do not
-     each need their own paragraph. Images are split on commas, captions on the | character.
-     Carousel captions are plain text: Markdown links will NOT work here, so write out
-     the collection name and box number instead of linking. -->
 
-{% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
-%}
-
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
-%}
-
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
-
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
-
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
 ## Construction and Contributers
 
