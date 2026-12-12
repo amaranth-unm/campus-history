@@ -7,8 +7,8 @@ header-image: castetter-hall-21.jpn  # the filename of your own image
 header-caption: UNM Archives
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+card-description: The history of Castetter Hall mirrors both biological education and research at the University of New Mexico. Built in 1952, the building has gone through several additions. This building exemplifies the university’s commitment to advancing the sciences, while maintaining some of its architectural history, in the process of enhancing opportunities for students’ education.
+start: 1952                                  # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
