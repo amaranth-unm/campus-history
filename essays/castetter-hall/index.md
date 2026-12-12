@@ -47,7 +47,11 @@ When you are quoting a historical source at more length, use a Markdown blockquo
 
 ## Construction of Castetter Hall 1952
 
-Use this section to show readers the evidence behind your interpretation. Explain what you found, where you found it, and how it changed what you thought you knew.
+Architect John Gaw Meem, who significantly influenced the aesthetic identity of UNM, designed Castetter Hall in 1952. By incorporating regional architectural elements, the building established a connection to the cultural and historical landscape of New Mexico.
+
+Completing this structure marked a vital turning point for the Biology Department. As the university expanded academically, the demand for dedicated laboratories, classrooms, and research spaces intensified. Castetter Hall provided the necessary infrastructure for students and faculty to pursue biological research.
+
+FBT Architects' historical records indicate that the initial 1952 construction remains the core of the facility’s later additions. Preserving this original portion reflects UNM’s strategy of balancing architectural heritage conservation with modern pedagogical needs.
 
 <!-- Full-width figure: the default for any landscape image wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
