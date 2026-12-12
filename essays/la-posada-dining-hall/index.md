@@ -13,9 +13,9 @@ start:                                   # the year your story begins, shown on 
 # Leave this line as it is.
 layout: essay
 ---
-# 
 
-La Posada Dining Hall has stood proudly at the northeastern residential section of the University of New Mexico's Albuquerque campus since 1969. La Posada has been a communal gathering place for students living in the university as alwaus intened, though it's been through many phases. Despite the many dificulties faced in it's construction, this place represents the University's connected enviroment, and it's development story perfectly depicts UNM's perserverance. Without La Posada, UNM just wouldn't be the same
+
+La Posada Dining Hall has stood proudly at the northeastern residential section of the University of New Mexico's Albuquerque campus since 1969. The story of its creation represents UNM's history of perseverance. It's function today is the same as it always has been: to give students a space for connection and community.
 
 ## Origins: The expansion of UNM's residential campus, 1965–1969
 
