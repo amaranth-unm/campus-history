@@ -48,7 +48,7 @@ Water Piping Isometric" | split: ','
 %}
 
 {% assign carousel_captions =
-"Blueprints for the 1976 remodeling's new floor plan. The dteails include proper dimensions and descriptive plans. Center for Southwest Research, University of New Mexico, Dept. of Facility Planning Architectural Drawings, stack 13, Drawer 01.|
+"Blueprints for the 1976 remodeling's new floor plan. The details include proper dimensions and descriptive plans. Center for Southwest Research, University of New Mexico, Dept. of Facility Planning Architectural Drawings, stack 13, Drawer 01.|
 Blueprints for the Sprinkler system, not to scale. Center for Southwest Research, University of New Mexico, Dept. of Facility Planning Architectural Drawings, stack 13, Drawer 01.|
 Blueprints for the Piping plans. Center for Southwest Research, University of New Mexico, Dept. of Facility Planning Architectural Drawings, stack 13, Drawer 01." | split: '|'
 %}
@@ -64,6 +64,12 @@ Blueprints for the Piping plans. Center for Southwest Research, University of Ne
 The biggest changes to La Posada throughout it's history come from 2015, where the dining hall began offering 24-hour service. Timothy Backes, then associate director of Business Operations, explained that the original idea was to give students somewhere to go at night. The extended hours also supported students with demanding class schedules and extracurricular commitments. This change resulted in another huge renovation for the building.
 
 Construction began in mid-October 2016. The renovation introduced a new, safer main entrance, improved accessibility, upgraded HVAC systems, and new natural lighting. The most important additions were the new food stations. These included a salad bar, a 'Red or Green' station with New Mexican foods, vegetarian and allerygy-sensitive options, and a Chef Innovation Station, where chefs prepared customized meals in front of diners as the centerpeice. La Posada reopened on August 30, 2017, with UNM holding an official reopening celebration, the #EatLikeALobo Block Party. The project was such a success it was awarded the 2017 AIA Architectural Design Award's "Honor Award-Interior Architecture"
+
+{% include images/juxtapose.html
+  image1="Student-Publications-Dining-Hall.jpg"
+  image2="La-Posada-Today.jpg"
+  caption="La Posada in 2 very different times. The look may be different, but it's purpose and meaning have stayed the same. Image 1:https://econtent.unm.edu Student Publications- Dining Hall. Image 2: https://www.va-architects.com/projects-highered/la-posada-dining-hall La Posada Dining Hall."
+%}
 
 ## What This Represents
 
