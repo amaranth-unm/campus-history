@@ -19,13 +19,9 @@ The La Posada Dining Hall has stood proudly at the northeastern residential sect
 
 ## Origins: La Posada's first phase
 
-La Posada emerged from a major period of campus development during the 1960s. In October 1965, the New Mexico Board of Educational Finance approved a university revenue-bond issue to finance several significant construction projects. These included The Pit basketball arena, an Olympic swimming pool, and the Laguna and DeVargas residence halls, along with La Posada dining hall. The projects reflected UNM's growing enrollment and its efforts to develop a more substantial residential campus.
+La Posada emerged from a major period of campus development during the 1960s. By 1966, the New Mexico Board of Educational Finance approved funding for several significant construction projects. These included the Laguna and DeVargas residence halls along with La Posada dining hall. The architectural team included Ernest J. Kump and William W. Ellison serving as the project's architect. The original concept and feeling for the project was to encourage a sense of community among students rather than simply providing conventional dormitory accommodations. Landscape architects Garrett Eckbo, Dean, Austin & Williams contributed to the surrounding landscape design. La Posada was completed by September 8th, 1969. 
 
-The architectural team responsible for La Posada included Ernest J. Kump and Associates, with William W. Ellison serving as project architect. The adjacent residential complex was designed to encourage a sense of community among students rather than simply provide conventional dormitory accommodations. Landscape architects Garrett Eckbo, Dean, Austin & Williams contributed to the surrounding landscape design.
 
-La Posada was completed in 1969. A New Mexico Historic Cultural Properties Inventory identifies September 8, 1969, as its construction date. The building was designed in a modern interpretation of the Spanish-Pueblo Revival architectural tradition, making it compatible with UNM's distinctive architectural identity while reflecting the modernist design sensibilities of the period.
-
-Its original design was particularly interesting. According to a 1973 architectural publication, La Posada functioned as a commons for students living in DeVargas, Laguna, and other university residence halls. It contained three dining rooms organized around a three-story, glass-enclosed dining room and patio. The arrangement made dining a social experience and provided a shared gathering space for the residential community.
 
 ## The building and its evolving role, 1970s–2000s
 
