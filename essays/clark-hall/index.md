@@ -45,7 +45,7 @@ An expansion of the building was planned during the later years in the 60’s. J
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
      Keep it centered, not floated. -->
 
-
+[Historic Clark Hall Document](Clark-hall-document.jpeg) 
 {% include images/figure.html
   class="img-center"
   width="55%"
