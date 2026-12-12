@@ -109,14 +109,11 @@ Background images cannot carry a caption the way a figure does, so put the sourc
 <!-- Single background image with a text box scrolling over it. Self-contained: no closing
      include needed. Pass height and pre-box-space WITH units. -->
 
-{% include scrollybox/bg.html
-  height="220vh"
-  image-url="sample-archive-photo.jpg"
-  position="center center"
-  pre-box-space="100vh"
-  font-size="200%"
-  line-height="150%"
-  box-content="Replace this with one or two sentences worth reading against a full-screen image. Keep it short. Long paragraphs do not work at this size."
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Castetter Hall Today 2023. #21"
+  image-path="Castetter-Hall.jpg"
 %}
 
 Back in the normal text column. Explain what the reader just saw and why you gave it a whole screen.
