@@ -94,7 +94,7 @@ Replace this with a caption for the second image. Grid captions accept [Markdown
   columns=2
 %}
 
-## Change Over Time
+## Edward Castetter and Loren Potter's Legacy
 
 Use this section to explain chronology. What changed, when, and why? What stayed the same? Which people or institutions had the power to shape what happened?
 
